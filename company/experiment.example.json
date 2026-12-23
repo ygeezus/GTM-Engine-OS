@@ -1,0 +1,12 @@
+{
+  "name": "problem-angle-test",
+  "hypothesis": "Naming the empty-chair problem earns more positive replies than naming admin time",
+  "one_variable": "first sentence",
+  "variants": ["empty chairs", "admin time"],
+  "unit": "account",
+  "primary_metric": "positive replies per 100 accounts contacted",
+  "minimum_per_variant": 300,
+  "stop_early_if": "bounce rate is over 3%",
+  "review_date": "YYYY-MM-DD",
+  "decision_rule": "Write it before launch"
+}
