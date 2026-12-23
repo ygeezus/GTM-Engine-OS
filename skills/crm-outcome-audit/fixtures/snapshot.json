@@ -1,0 +1,15 @@
+{
+  "owners": [{"id": "1", "archived": false}, {"id": "2", "archived": true}],
+  "contacts": [
+    {"id": "10", "email": "ana@northwind.example", "owner_id": "1", "status": "Attempting"},
+    {"id": "11", "email": "ben@northwind.example", "owner_id": "2", "status": "New"},
+    {"id": "12", "email": "Cy@contoso.example", "owner_id": "1", "status": "Disqualified"},
+    {"id": "13", "email": "cy@contoso.example", "owner_id": "1", "status": null}
+  ],
+  "leads": [
+    {"id": "20", "contact_id": "10", "owner_id": "1", "stage": "Attempting"},
+    {"id": "21", "contact_id": "11", "owner_id": null, "stage": "New"},
+    {"id": "22", "contact_id": "12", "owner_id": "1", "stage": "Connected"}
+  ],
+  "last_synced_activity_at": "2026-01-10T12:00:00Z"
+}
