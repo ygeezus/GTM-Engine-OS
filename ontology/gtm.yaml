@@ -1,0 +1,69 @@
+# One meaning per word. Example values: replace the systems with your own.
+version: 1
+
+entities:
+  company:
+    meaning: A legal or operating business we could sell to
+    key: domain
+    source_of_truth: crm
+    note: One company can have many domains and many workspaces
+  person:
+    meaning: A human, tied to a company by a role that can end
+    key: person_id
+    source_of_truth: crm
+    note: Email is an attribute, not an identity. People change jobs and use aliases
+  workspace:
+    meaning: A product account created by self-serve or sales
+    key: workspace_id
+    source_of_truth: product
+  lead:
+    meaning: One sales attempt with one person, with an owner and a stage
+    key: lead_id
+    source_of_truth: crm
+  deal:
+    meaning: A buying process with an amount and a close date
+    key: deal_id
+    source_of_truth: crm
+  subscription:
+    meaning: A paid agreement
+    key: subscription_id
+    source_of_truth: billing
+  signal:
+    meaning: A dated, sourced observation that may change timing
+    key: signal_id
+    source_of_truth: warehouse
+    note: No date or no source means it is not a signal
+  activity:
+    meaning: Something that happened between us and a person
+    key: activity_id
+    source_of_truth: crm
+    note: Use the time it happened, not the time it was logged
+
+relationships:
+  - {from: person, verb: works_at, to: company}
+  - {from: workspace, verb: belongs_to, to: company}
+  - {from: lead, verb: targets, to: person}
+  - {from: deal, verb: is_with, to: company}
+  - {from: subscription, verb: pays_for, to: workspace}
+  - {from: signal, verb: observed_at, to: company}
+  - {from: activity, verb: involves, to: person}
+
+stages:
+  lead:
+    order: [new, attempting, connected, qualified, disqualified]
+    set_by_automation: [new, attempting, connected]
+    set_by_person: [qualified, disqualified]
+
+metrics:
+  positive_reply_rate:
+    numerator: people who replied with interest
+    denominator: people contacted
+    clock: date of first contact
+  win_rate:
+    numerator: deals won
+    denominator: deals won plus deals lost
+    clock: close date
+  outbound_meeting:
+    numerator: meetings held where the person replied to outbound before booking
+    denominator: none
+    clock: meeting date
