@@ -1,0 +1,31 @@
+{
+  "name": "b2b-desk-sales",
+  "description": "A B2B company (software, services, or products sold to other businesses) that sells through a desk-based sales team: SDRs, BDRs, inside sales and account executives who prospect and close by email, phone, video and LinkedIn.",
+  "target_specialty": "",
+  "must_be": ["a company whose customers are other businesses", "a company whose sales roles prospect and sell remotely or from an office, not by visiting sites or territories in person"],
+  "focus_required": "primary_or_major",
+  "pass_if": [
+    "Sells software, a platform, data, fintech, or professional services to companies (B2B pricing, demo requests, case studies, customer logos)",
+    "Sales roles are SDR, BDR, inside sales, or account executive working leads by email, phone, video call or LinkedIn",
+    "Job titles or summaries mention outbound prospecting, pipeline, demos, quotas, or a CRM such as Salesforce or HubSpot",
+    "Remote or hybrid sales roles with no required travel to customer sites"
+  ],
+  "fail_if": [
+    "Field sales: outside sales, territory sales reps who visit customers or job sites, door-to-door, route sales, merchandisers, field account managers, driving to farms, dealers, contractors or properties",
+    "Consumer sales (B2C): retail, restaurants, hospitality, car dealerships, home services sold to homeowners, insurance sold to individuals, real estate agents, patient or student acquisition",
+    "Staffing agencies, recruiters, and job boards (they hire for their clients)",
+    "Outbound, lead-generation, appointment-setting, GTM, RevOps or sales-outsourcing agencies and consultancies",
+    "Franchise or local small businesses with one or two sales hires and a local market",
+    "Non-profits, schools, government bodies and healthcare providers that sell to individuals"
+  ],
+  "near_misses": [
+    {"type": "field_sales_b2b", "why": "sells to businesses but the rep drives to customers or covers a physical territory, so the desk-based motion does not apply"},
+    {"type": "b2c_consumer", "why": "sells to individuals or households, so a B2B outbound system does not fit"},
+    {"type": "gtm_agency_competitor", "why": "sells outbound or GTM services, so it is a competitor, not a buyer"},
+    {"type": "staffing_recruiter", "why": "hiring is its product, not a sign of a growing sales motion"},
+    {"type": "local_services", "why": "local trades or services sold in one area, not a repeatable outbound motion"}
+  ],
+  "evidence_keywords": ["saas", "platform", "b2b", "enterprise", "demo", "pipeline", "outbound", "inside sales", "sdr", "bdr", "crm", "salesforce", "hubspot", "outside sales", "territory", "field", "door-to-door", "route", "dealer", "retail", "consumer", "homeowners", "patients", "staffing", "recruiting", "lead generation", "appointment setting"],
+  "page_hints": ["pricing", "customers", "case-studies", "platform", "solutions", "careers"],
+  "min_score": 70
+}

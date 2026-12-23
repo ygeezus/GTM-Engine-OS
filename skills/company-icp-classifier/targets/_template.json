@@ -1,0 +1,19 @@
+{
+  "name": "short-kebab-name",
+  "description": "One or two sentences: what a matching company is and why it fits this campaign.",
+  "target_specialty": "The specific thing the company must focus on (leave empty for a broad business-model target like 'saas').",
+  "must_be": ["The kind of entity it must be, e.g. 'a law firm', 'a brand that sells products', 'a software vendor'"],
+  "focus_required": "primary | primary_or_major | any_substantial | any_mention",
+  "pass_if": [
+    "Observable website sign of a match (write signs you could SEE on a site, not firmographics)"
+  ],
+  "fail_if": [
+    "Look-alike pattern that is NOT a match — name the specific trap (directories, vendors that serve the niche, agencies, general practices that list the niche as one of many)"
+  ],
+  "near_misses": [
+    {"type": "snake_case_label", "why": "why this look-alike fails the campaign"}
+  ],
+  "evidence_keywords": ["words that point toward a match", "AND words that point toward each near-miss"],
+  "page_hints": ["url-slugs-worth-reading", "e.g. pricing, practice-areas, shop"],
+  "min_score": 70
+}

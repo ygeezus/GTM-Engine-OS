@@ -1,0 +1,33 @@
+{
+  "name": "bankruptcy-law-firm",
+  "description": "A law firm or solo attorney practice whose main business is bankruptcy law: consumer bankruptcy (Chapter 7, Chapter 13) and/or business bankruptcy (Chapter 11), representing debtors or creditors.",
+  "target_specialty": "bankruptcy law (Chapter 7, 11, or 13)",
+  "must_be": ["a law firm or an attorney practice that gives legal representation to clients"],
+  "focus_required": "primary_or_major",
+  "pass_if": [
+    "Bankruptcy is in the firm name, the main headline, or the main navigation",
+    "Dedicated pages for Chapter 7 and/or Chapter 13 (or Chapter 11) filings",
+    "Attorneys are described as bankruptcy attorneys or bankruptcy specialists",
+    "Bankruptcy-adjacent debt services (foreclosure defense, wage garnishment, creditor harassment) support the bankruptcy practice"
+  ],
+  "fail_if": [
+    "General practice or personal-injury firm that lists bankruptcy as one of many practice areas with no special weight",
+    "Large full-service firm where restructuring/insolvency is one group among many (for example, a big-law firm with a restructuring practice)",
+    "Debt-settlement, debt-relief, debt-consolidation, or credit-repair company that is not a law firm",
+    "Legal directory, lawyer-referral service, or lead-generation site (for example, Justia, Avvo, FindLaw, AttorneyReview)",
+    "Bankruptcy court, trustee office, government agency, or bar association",
+    "Lender, collection agency, or financial advisor"
+  ],
+  "near_misses": [
+    {"type": "general_practice_firm", "why": "offers bankruptcy but it is not the firm's focus; outreach about a bankruptcy practice will not land"},
+    {"type": "biglaw_restructuring_group", "why": "a restructuring group inside a large firm is a different buyer with a different motion"},
+    {"type": "debt_settlement_company", "why": "talks about bankruptcy constantly but is not a law firm"},
+    {"type": "legal_directory", "why": "lists bankruptcy lawyers but is a lead-gen website, not a firm"}
+  ],
+  "evidence_keywords": ["bankruptcy", "chapter 7", "chapter 13", "chapter 11", "bankruptcy attorney",
+                        "bankruptcy lawyer", "automatic stay", "means test", "discharge", "debt relief",
+                        "foreclosure", "wage garnishment", "practice areas", "personal injury",
+                        "family law", "criminal defense", "estate planning", "find a lawyer"],
+  "page_hints": ["bankruptcy", "chapter-7", "chapter-13", "chapter-11", "debt-relief", "restructuring", "practice-areas"],
+  "min_score": 70
+}

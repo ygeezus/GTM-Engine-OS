@@ -1,0 +1,31 @@
+{
+  "name": "ecommerce",
+  "description": "A brand or retailer that sells physical products directly to buyers through its own online store (DTC or online retail).",
+  "target_specialty": "selling physical products through its own online store",
+  "must_be": ["a brand or retailer that sells products to buyers"],
+  "focus_required": "primary_or_major",
+  "pass_if": [
+    "Product pages with prices and an add-to-cart / add-to-bag / checkout flow on the company's own site",
+    "Collections, product catalog, size guides, shipping and returns policies",
+    "The company sells its own brand of products (DTC) or curates products it sells directly",
+    "Store platform signals (Shopify, WooCommerce, Magento, BigCommerce) on a store that sells products"
+  ],
+  "fail_if": [
+    "Ecommerce software or platform vendor (store builders, payments, shipping tools, marketing apps for stores) — these are SaaS companies that serve ecommerce, not stores",
+    "Agency or consultancy that builds or markets online stores for clients",
+    "Brand that only sells through retailers or Amazon and has no store on its own site (store locator / where-to-buy only)",
+    "B2B manufacturer or wholesaler with a quote-request form and no public checkout",
+    "Marketplace connecting third-party sellers, unless the target explicitly includes marketplaces"
+  ],
+  "near_misses": [
+    {"type": "ecommerce_saas_vendor", "why": "serves online stores but is itself a software company"},
+    {"type": "ecommerce_agency", "why": "builds or markets stores for clients"},
+    {"type": "wholesale_only_brand", "why": "no direct-to-buyer online store"}
+  ],
+  "evidence_keywords": ["add to cart", "add to bag", "shop now", "checkout", "free shipping", "returns",
+                        "in stock", "sold out", "size guide", "collections", "shop all", "klarna",
+                        "afterpay", "where to buy", "store locator", "wholesale", "request a quote",
+                        "pricing", "free trial", "for merchants"],
+  "page_hints": ["shop", "collections", "products", "store"],
+  "min_score": 70
+}

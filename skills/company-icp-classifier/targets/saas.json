@@ -1,0 +1,31 @@
+{
+  "name": "saas",
+  "description": "A company whose main business is selling subscription access to its own software product (web app, platform, or API), sold to businesses or consumers.",
+  "target_specialty": "",
+  "must_be": ["a company that builds and sells its own software product as a subscription or usage-based service"],
+  "focus_required": "any_mention",
+  "pass_if": [
+    "A product the customer signs up for, logs in to, or connects to via API",
+    "Pricing tiers per month, per seat, per user, or by usage — or a free trial / free plan / book-a-demo flow for a software product",
+    "Product pages describing features, integrations, dashboards, or workflows",
+    "Security/compliance or admin features typical of software vendors (SOC 2, SSO, roles)"
+  ],
+  "fail_if": [
+    "Agency, consultancy, or dev shop that builds custom software for clients (services, not a product)",
+    "IT services, managed services, or systems integrator that resells other vendors' software",
+    "Ecommerce store or physical-product brand that only uses software (has a login for customer accounts)",
+    "Hardware company whose software only runs its devices",
+    "Marketplace or media site where the software is not what the customer pays for"
+  ],
+  "near_misses": [
+    {"type": "software_dev_agency", "why": "sells development hours, not a product"},
+    {"type": "it_services_reseller", "why": "resells or implements other vendors' software"},
+    {"type": "tech_enabled_service", "why": "the software is a delivery channel for a human service the customer really pays for"}
+  ],
+  "evidence_keywords": ["pricing", "free trial", "start free", "sign up", "log in", "per month", "per user",
+                        "per seat", "api", "integrations", "dashboard", "book a demo", "request a demo",
+                        "soc 2", "sso", "our services", "custom software", "development services",
+                        "consulting", "add to cart"],
+  "page_hints": ["pricing", "product", "features", "platform", "integrations"],
+  "min_score": 70
+}
