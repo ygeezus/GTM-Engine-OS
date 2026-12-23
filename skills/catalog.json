@@ -1,0 +1,1367 @@
+[
+ {
+  "name": "win-loss-analysis",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Find why deals are won and lost from CRM, calls and billing, then turn it into ICP rules and changes to the GTM system.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "win-loss-rewind",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Won/Lost/10X \u2014 builds a customer-fit discriminator by working backward from outcome (which customers won, which were lost, and which are 10X, meaning...",
+  "tested": true,
+  "adapted": true
+ },
+ {
+  "name": "dossier-data-auditor",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Pre-flight partner to the dossier-builder skill \u2014 audit customer/prospect data quality before a dossier build (or after, or standalone).",
+  "tested": true,
+  "adapted": true
+ },
+ {
+  "name": "dossier-builder",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Build per-account customer or prospect dossiers from every system a company has \u2014 Gong/calls, CRM, billing, product, support, email \u2014 joined into a...",
+  "tested": true,
+  "adapted": true
+ },
+ {
+  "name": "transcript-analysis",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Extract actionable intelligence from sales call transcripts.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "objection-mining",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Systematically extract, classify, and pre-handle prospect objections from sales data.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "customer-research",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Conduct, analyze, or synthesize customer research.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "illumination-questions",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Principle-driven cold email copywriting based on Josh Braun's Poke the Bear methodology.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "situation-mining",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Mine prospect situations for diagnostic messaging using Stealth Offer framework.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "reddit-insights",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Search and analyze Reddit content using semantic AI search via reddit-insights.com MCP server.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "market-research",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Run validated search processes against a company or person.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "gtm-market-deep-research",
+  "stage": "1. Win/loss and customer evidence",
+  "summary": "Run a deep market-intelligence research pass on how a specific industry/segment adopts a category of tooling, and convert the findings into...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "gtm-ontology",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Define what GTM words and records mean, how they connect, and which system wins when two disagree.",
+  "tested": true,
+  "adapted": false
+ },
+ {
+  "name": "icp-architect",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Use when building or refining an Ideal Customer Profile (ICP), defining target personas, mapping buyer psychographics, or discovering where prospects...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "icp-matrix-builder",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Build comprehensive Ideal Customer Profile matrices that define exactly who to target.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "icp-onboarding",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Conversational intake for cold email campaigns.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "icp-prompt-builder",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Interactive loop that builds and tunes an AI prompt for evaluating whether a company fits a client's ICP.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "persona-development",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Build detailed buyer personas grounded in real data, not assumptions.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "segment",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Define one target segment before building a list: criteria, volume, signals, pain, offer and disqualifiers.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "positioning-basics",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Help founders and marketers nail their positioning.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "product-marketing",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Create or update their product marketing context document.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "gtm-strategy",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Generate GTM strategy docs with market research, TAM segmentation, personas, and campaign copy.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "message-market-fit",
+  "stage": "2. ICP, personas and ontology",
+  "summary": "Systematic message-market fit testing engine.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "list-builder",
+  "stage": "3. Market and lists",
+  "summary": "META skill \u2014 build the largest possible qualified lead list for any request, end to end.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "tam-directory-map",
+  "stage": "3. Market and lists",
+  "summary": "Map a whole market from public and trade directories instead of one database: government awards, licence rosters, associations and people search...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "tam-mapping",
+  "stage": "3. Market and lists",
+  "summary": "Build total addressable market databases for any B2B vertical.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "tam-map",
+  "stage": "3. Market and lists",
+  "summary": "Build a segmented, SMTP-verified, campaign-ready TAM from an ICP description.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "ranked-list-builder",
+  "stage": "3. Market and lists",
+  "summary": "Build a verified lead list that arrives sorted best-fit-first, with a reason beside every account.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "lookalike-list-builder",
+  "stage": "3. Market and lists",
+  "summary": "Expand from known-good customers to a ranked list of similar companies.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "list-expander",
+  "stage": "3. Market and lists",
+  "summary": "Expand a hard-to-build niche list from ~10 known-good seed companies into a full qualified TAM.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-lookalikes",
+  "stage": "3. Market and lists",
+  "summary": "Turns one customer case study into the tightest list of companies that would read that case study and see themselves.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "gtm-prospecting",
+  "stage": "3. Market and lists",
+  "summary": "Choose the right way to prospect: deep research on one account, a list for a segment, or contacts for accounts you already have.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "prospecting",
+  "stage": "3. Market and lists",
+  "summary": "Find, qualify, and build a list of prospects to reach out to, across B2B SaaS, general B2B, or local small businesses.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "google-search-operators",
+  "stage": "3. Market and lists",
+  "summary": "Google search operator library and Serper runner for account research and signal detection.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "google-maps-list-builder",
+  "stage": "3. Market and lists",
+  "summary": "Scrape Google Maps for local businesses by category and location, output CSV ready for cold email enrichment.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "local-directory-scraper",
+  "stage": "3. Market and lists",
+  "summary": "Builds lead lists from public directories, association websites, local business listings, and Google Maps.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "linkedin-sourcing",
+  "stage": "3. Market and lists",
+  "summary": "Find companies, creators and high-intent posts on LinkedIn for an ICP, then turn relevant engagers into a reviewed list.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "competitor-engagers",
+  "stage": "3. Market and lists",
+  "summary": "Find people actively engaging with competitor LinkedIn posts.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "account-qualification",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Systematically evaluate whether a target account is worth pursuing.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "qualification-scorer",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Use when scoring leads, qualifying prospects, prioritizing pipeline, deciding which accounts to pursue, or building a lead scoring model.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "company-icp-classifier",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Decide whether each company really fits a target, using company data and website evidence, with quotes and an explicit unclear verdict.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "icp-score-leads",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Score a batch of accounts against a written ICP rubric with an LLM, one record per call, with reasons and a resumable run.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "calibrated-judge",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Score rows with Jev, TypeSafe's calibrated evaluation model, and get a probability plus one of four actions (accept, reject, review, insufficient)...",
+  "tested": true,
+  "adapted": true
+ },
+ {
+  "name": "crawford",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Build evidence packets for a list of companies or people (Crawford \"Job 8\").",
+  "tested": true,
+  "adapted": true
+ },
+ {
+  "name": "jev-company-classifier",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Classify companies against a target type with a calibrated decision model that returns probabilities, so code can set thresholds and send unsure rows...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "jev-industry-classifier",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Assign an industry to a raw list of domains from website evidence and a fixed taxonomy, with parked and dead sites separated.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "enrichment-pipeline",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Enrich a CSV of companies or contacts through a provider waterfall while keeping raw data, cost and provenance.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "gtm-enrichment",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Plan and run contact enrichment: check inputs, choose providers, order them, verify results and hand off a clean list.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "blitz-pipeline",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Build a contact list end to end from a B2B data API: companies, decision makers, emails and verification.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "techsight-enrichment",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Add a technology column to an account list by scanning each website, resumably, then join the result to every stage of a pipeline.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "email-verify",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Verify an email list before sending and keep deliverable addresses only.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "mailtester-ninja-verify",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Bulk email verification via the MailTester Ninja API.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "jev-email-match",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Check that an enriched email belongs to this person at this company, before upload.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "linkedin-email-recovery",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Recover missing or undeliverable work emails by resolving the right LinkedIn profile first, then looking up and verifying.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "company-name-cleaner",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Clean company names so they read naturally in a sentence, and never invent a word.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "job-title-cleaner",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Cleans job titles in CSVs or lead lists with Azure OpenAI, one row per request, into short normalized outbound-friendly forms.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "playbook-first-name-cleaning",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Turns the raw first-name field on a lead row into the name a person would actually be greeted by, so it can open an email.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-social-link-finding",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Resolve a company domain to its verified official social profile URLs (LinkedIn, X, Facebook, Instagram, YouTube, TikTok).",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "list-quality-scorecard",
+  "stage": "4. Qualify, enrich and verify",
+  "summary": "Pre-send quality scorecard for any lead list.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "buying-window",
+  "stage": "5. Signals and priority",
+  "summary": "Score whether an account has a reason to buy now, using dated signals that decay.",
+  "tested": true,
+  "adapted": false
+ },
+ {
+  "name": "trigger-library",
+  "stage": "5. Signals and priority",
+  "summary": "Pick buying triggers by the change they reveal, where to detect them, how long they last and which problem they imply.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "trigger-mapping",
+  "stage": "5. Signals and priority",
+  "summary": "Map business events to outreach triggers.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "intent-signals",
+  "stage": "5. Signals and priority",
+  "summary": "Detect, categorize, and score buying intent signals from multiple data sources.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "signal-scanner",
+  "stage": "5. Signals and priority",
+  "summary": "Use when searching for buying signals, detecting intent data, scoring prospect readiness, or monitoring accounts for trigger events.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "signal-validator",
+  "stage": "5. Signals and priority",
+  "summary": "Recommend which signals to run for a campaign, validate signals from positive responder data, and build the Clay/Apify setup for confirmed signals.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "lead-prioritization",
+  "stage": "5. Signals and priority",
+  "summary": "Rank leads by conversion probability using weighted scoring models.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "playbook-fundraising",
+  "stage": "5. Signals and priority",
+  "summary": "Produces a copy-ready sentence about a company's funding round, and the list-building filters that select companies which have ever raised or raised...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-hiring-surge",
+  "stage": "5. Signals and priority",
+  "summary": "Produces a copy-ready clause about a company adding people to one specific department in the last 6 months, plus the department-level headcount...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-job-posting-language",
+  "stage": "5. Signals and priority",
+  "summary": "Produces a copy-ready clause about a role a company is currently hiring for, filtered by language the client cares about (for example \"cold call\"...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-new-in-role",
+  "stage": "5. Signals and priority",
+  "summary": "Produces a copy-ready clause about someone who recently started or changed into their current job title.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-linkedin-engagement",
+  "stage": "5. Signals and priority",
+  "summary": "Turn the people who like and comment on a source account's LinkedIn posts (a competitor, or one of the client's own customers) into ICP-filtered...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-social-posts",
+  "stage": "5. Signals and priority",
+  "summary": "Fetches the most recent usable LinkedIn post from a company page OR a person's profile and stores the post content itself, with an optional AI...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-warm-intros",
+  "stage": "5. Signals and priority",
+  "summary": "Build prospect lists where the prospect is already one hop from the client, and write the line that says so.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-ad-library",
+  "stage": "5. Signals and priority",
+  "summary": "Produces a line about what a company is currently advertising on Facebook and Instagram, from the Meta Ad Library.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-pricing-page",
+  "stage": "5. Signals and priority",
+  "summary": "Decides whether a company publishes public self-serve pricing and extracts its plan tiers, price points and feature axis.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-case-study-page",
+  "stage": "5. Signals and priority",
+  "summary": "Finds a prospect company's own case-study or customer-stories page and pulls one named customer off it, so email 1 can open with \"saw your work with...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-tech-on-website",
+  "stage": "5. Signals and priority",
+  "summary": "Decides which named technologies a company actually runs on its website, verified against the live site.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-google-site-search",
+  "stage": "5. Signals and priority",
+  "summary": "Checks whether a company's own website mentions a specific keyword, using one simple Google site: query per keyword through a SERP API, and turns the...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-name-to-other-prospects",
+  "stage": "5. Signals and priority",
+  "summary": "Names 2 other right-fit people at the prospect's own company so an email can ask \"is this you or them?\" without ever naming the person being emailed.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "lead-magnet-builder",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Create a lead magnet that solves one real problem and shows who is worth a sales call: idea, build, delivery, follow-up and measurement.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "lead-magnet-brainstorm",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Helps the user come up with free lead magnets or hooks to offer in cold emails.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "lead-magnets",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Create, plan, or optimize a lead magnet for email capture or lead generation.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "offer-builder",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "ALWAYS invoke this skill \u2014 never answer manually \u2014 any time a user pastes or describes a complex/sophisticated market, industry, sector, or vertical...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "offers",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Design, construct, or improve an offer \u2014 the thing they actually sell \u2014 including value framing, bonus stacking, guarantee design, scarcity/urgency...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "free-tools",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Plan, evaluate, or build a free tool for marketing purposes \u2014 lead generation, SEO value, or brand awareness.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "pricing",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Pricing decisions, packaging, or monetization strategy.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "case-study-builder",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Turn client wins into formatted case studies for proposals, social proof, and sales conversations.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "testimonial-collector",
+  "stage": "6a. Offers and lead magnets",
+  "summary": "Systematically gather, score, and format client testimonials.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "personalized-sample-studio",
+  "stage": "6b. AI creative",
+  "summary": "Make a small, useful creative sample for an interested prospect using their real product, then draft the message that shares it.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "ad-creative-research",
+  "stage": "6b. AI creative",
+  "summary": "Turn public competitor ads into tested creative briefs: capture, clean, find durable patterns, decode them and write original briefs with an approval...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "ad-creative",
+  "stage": "6b. AI creative",
+  "summary": "Generate, iterate, or scale ad creative \u2014 headlines, descriptions, primary text, or full ad variations \u2014 for any paid advertising platform.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "product-image-realism",
+  "stage": "6b. AI creative",
+  "summary": "Prompt and check AI product and lifestyle images so they look like real photos and keep the product accurate.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "ai-ugc-video-ads",
+  "stage": "6b. AI creative",
+  "summary": "Plan and produce short AI video ads that feel native to social: script, shot list, generation, edit and disclosure.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "photo-walkthrough-video",
+  "stage": "6b. AI creative",
+  "summary": "Turn a set of property or venue photos into one smooth walkthrough video without inventing rooms or objects.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "image",
+  "stage": "6b. AI creative",
+  "summary": "Create, generate, edit, or optimize images for marketing \u2014 blog heroes, social graphics, product mockups, profile banners, listing visuals, or brand...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "video",
+  "stage": "6b. AI creative",
+  "summary": "Create, generate, or produce video content using AI tools or programmatic frameworks.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "deck-generator",
+  "stage": "6b. AI creative",
+  "summary": "Generate professional presentations with AI-generated images.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "creative-angles",
+  "stage": "6b. AI creative",
+  "summary": "Generate ranked creative angles from hidden signals using lateral thinking.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-creative-ideas",
+  "stage": "6b. AI creative",
+  "summary": "The 3-bullet creative ideas email.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "cold-email-sequence",
+  "stage": "6c. Copy and messaging",
+  "summary": "Write a short cold email sequence modeled on proven examples, one problem per email.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "sequence-architecture",
+  "stage": "6c. Copy and messaging",
+  "summary": "Design multi-step outbound sequences that convert.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "copy-frameworks",
+  "stage": "6c. Copy and messaging",
+  "summary": "Battle-tested cold email copy frameworks that earn replies.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "winning-copy-extraction",
+  "stage": "6c. Copy and messaging",
+  "summary": "Extract, analyze, and replicate the patterns behind your highest-performing email copy.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "personalization-engine",
+  "stage": "6c. Copy and messaging",
+  "summary": "Turn raw prospect data into compelling personalized email elements.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "personalization-subagent-pattern",
+  "stage": "6c. Copy and messaging",
+  "summary": "Reusable approval-loop pattern for fanning out lead personalization across parallel Claude Code Task sub-agents.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "playbook-ai-specificity",
+  "stage": "6c. Copy and messaging",
+  "summary": "Writes the one sentence that makes a generic offer feel written for this one company.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "cold-email-angle-tester",
+  "stage": "6c. Copy and messaging",
+  "summary": "Initial prompt for testing cold email angles per marketing persona.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "campaign-copywriting",
+  "stage": "6c. Copy and messaging",
+  "summary": "Creates cold email copy through a stepwise confirmation process.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "executive-vs-user-messaging",
+  "stage": "6c. Copy and messaging",
+  "summary": "Write different messages for the person who signs and the person who uses the product, and connect the two.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "copywriting",
+  "stage": "6c. Copy and messaging",
+  "summary": "Write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, about pages, or product...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "copy-editing",
+  "stage": "6c. Copy and messaging",
+  "summary": "Edit, review, or improve existing marketing copy, or refresh outdated content.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "plain-writing",
+  "stage": "6c. Copy and messaging",
+  "summary": "Remove AI writing patterns from prose.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "voice-extractor",
+  "stage": "6c. Copy and messaging",
+  "summary": "Extract and document someone's authentic writing voice from samples.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "marketing-psychology",
+  "stage": "6c. Copy and messaging",
+  "summary": "Apply psychological principles, mental models, or behavioral science to marketing.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "spam-guard",
+  "stage": "6c. Copy and messaging",
+  "summary": "Always-on spam word filter and deliverability guardrails for all cold email copy.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "gtm-campaign",
+  "stage": "7. Campaigns and channels",
+  "summary": "Take a verified list and approved message from setup to launch and the first days of monitoring.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "gtm-campaign-ideas",
+  "stage": "7. Campaigns and channels",
+  "summary": "GTM campaign ideation skill \u2014 recommend signal types, data sources, automation workflows, and campaign angles based on a client's ICP, vertical...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "campaign-strategy",
+  "stage": "7. Campaigns and channels",
+  "summary": "Generates 15-25+ cold outbound campaign ideas with targeting strategies, AI personalization approaches, and value propositions.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "campaign-launch",
+  "stage": "7. Campaigns and channels",
+  "summary": "Full cold email campaign setup from CSV to sending.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "campaign-platform-defaults",
+  "stage": "7. Campaigns and channels",
+  "summary": "Set safe defaults for email and LinkedIn sending tools before launch: inboxes, limits, variables, tracking, stop rules and draft-first checks.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "signal-campaign-builder",
+  "stage": "7. Campaigns and channels",
+  "summary": "Build an outbound campaign from a buying signal such as hiring, funding, technology, product usage or an event.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "outbound-engine",
+  "stage": "7. Campaigns and channels",
+  "summary": "Design, analyze, and optimize cold outbound email campaigns for Instantly.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "cold-email-kickoff",
+  "stage": "7. Campaigns and channels",
+  "summary": "Single \"start here\" orchestrator for new cold email operators.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "cold-email-starter-kit",
+  "stage": "7. Campaigns and channels",
+  "summary": "Complete beginner-friendly cold email toolkit.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "cold-email-weekly-rhythm",
+  "stage": "7. Campaigns and channels",
+  "summary": "Operational playbook for running cold email continuously.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "linkedin-outreach",
+  "stage": "7. Campaigns and channels",
+  "summary": "Plan a careful LinkedIn campaign: profile, audience, connection note, messages, pacing and reply handling.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "cold-call-scripts",
+  "stage": "7. Campaigns and channels",
+  "summary": "Prepare a short cold call: opener, reason, question, objections, voicemail and no-show recovery.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "emails",
+  "stage": "7. Campaigns and channels",
+  "summary": "Create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "ads",
+  "stage": "7. Campaigns and channels",
+  "summary": "Paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "events",
+  "stage": "7. Campaigns and channels",
+  "summary": "Plan, run, sponsor, speak at, or get pipeline from events \u2014 webinars, conferences, trade shows, meetups, dinners, workshops, virtual summits, or user...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "influencer-marketing",
+  "stage": "7. Campaigns and channels",
+  "summary": "Run influencer, creator, or ambassador partnerships to promote their product \u2014 finding and vetting partners, structuring deals, briefing creators...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "launch",
+  "stage": "7. Campaigns and channels",
+  "summary": "Plan a product launch, feature announcement, or release strategy.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "referrals",
+  "stage": "7. Campaigns and channels",
+  "summary": "Create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "domain-health-check",
+  "stage": "7. Campaigns and channels",
+  "summary": "Check MX, SPF, DKIM and DMARC for sending domains and explain what to fix.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "email-deliverability-audit",
+  "stage": "7. Campaigns and channels",
+  "summary": "Diagnostic audit for a running cold email program.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "deliverability-incident-response",
+  "stage": "7. Campaigns and channels",
+  "summary": "Triage playbook for when cold email deliverability breaks.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "hubspot-operations",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Change or integrate HubSpot safely: properties, workflows, custom objects, permissions, the API and data quality.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "crm-outcome-audit",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Find silent CRM failures that API logs miss: records with archived owners, status and stage conflicts, unowned open leads, duplicates and stalled...",
+  "tested": true,
+  "adapted": false
+ },
+ {
+  "name": "crm-hygiene-scanner",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Use when auditing CRM data quality, finding duplicate records, identifying stale leads, cleaning pipeline data, or improving data hygiene.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "lead-routing",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Design, test and audit lead and account routing across a CRM and a scheduler.",
+  "tested": true,
+  "adapted": false
+ },
+ {
+  "name": "revops",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Revenue operations, lead lifecycle management, or marketing-to-sales handoff processes.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "product-signals-to-crm",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Design the flow of product usage and billing data into the CRM so sales can act on it.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "transcript-crm-enrich",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Turn a sales call transcript into structured CRM updates and a follow-up draft, with a quote behind every field.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "attribution",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting numbers across...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "analytics",
+  "stage": "8. RevOps, routing and CRM",
+  "summary": "Set up, improve, or audit analytics tracking and measurement.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "ai-reply-agent",
+  "stage": "8b. Replies and meetings",
+  "summary": "Set up an AI agent that reads replies, sorts them, drafts answers and waits for approval before anything is sent.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "reply-classifier",
+  "stage": "8b. Replies and meetings",
+  "summary": "Classify and respond to cold email replies using PlusVibe MCP.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "inbound-lead-response",
+  "stage": "8b. Replies and meetings",
+  "summary": "Respond to inbound leads quickly and route them well: demo requests, trials, forms and chat.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "meeting-booking",
+  "stage": "8b. Replies and meetings",
+  "summary": "Book, confirm and rescue sales meetings: time zones, invites, reminders, no-shows and handoff to the rep.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "meeting-prep-dossier",
+  "stage": "9. Sales",
+  "summary": "Create a one-page brief before a sales call: account, people, recent events, CRM history, questions and risks.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "account-research-brief",
+  "stage": "9. Sales",
+  "summary": "Use when preparing to engage a target account, researching a company before outreach, or building pre-call intelligence.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "lead-dossier",
+  "stage": "9. Sales",
+  "summary": "Multi-source account research, cascade enrichment, and lead pipeline.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "competitor-research",
+  "stage": "9. Sales",
+  "summary": "Runs Exa-powered research on a competitor product and saves a structured {competitor_slug}_research.json profile (what they do, target customer, key...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "competitor-profiling",
+  "stage": "9. Sales",
+  "summary": "Research, profile, or analyze competitors from their URLs.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "competitive-battlecard",
+  "stage": "9. Sales",
+  "summary": "Use when analyzing competitors, creating sales battlecards, building competitive positioning, preparing for competitive deals, or updating...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "sales-enablement",
+  "stage": "9. Sales",
+  "summary": "Create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "sales-playbook",
+  "stage": "9. Sales",
+  "summary": "Price on value and prepare sales conversations: packaging, call structure, pricing options and upsell.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "sales-pipeline",
+  "stage": "9. Sales",
+  "summary": "Turn website visitors, buying triggers and stalled deals into a worked pipeline, with suppression and routing.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "revenue-intelligence",
+  "stage": "9. Sales",
+  "summary": "Link sales calls, content and pipeline to revenue: call insights, attribution and client reports.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "experiment-design",
+  "stage": "10. Measure and learn",
+  "summary": "Framework for running single-variable cold email experiments.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "ab-testing",
+  "stage": "10. Measure and learn",
+  "summary": "Plan, design, or implement an A/B test or experiment, or build a growth experimentation program.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "performance-analysis",
+  "stage": "10. Measure and learn",
+  "summary": "Work out what a campaign's results mean and where to fix it, from delivery to revenue.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "campaign-benchmarking",
+  "stage": "10. Measure and learn",
+  "summary": "Judge results against a fair comparison: your own history, similar audiences and a control group.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "positive-reply-scoring",
+  "stage": "10. Measure and learn",
+  "summary": "Pulls replies from a Smartlead campaign, classifies each as positive/neutral/negative/OOO/bounce/unsubscribe using Claude, and reports the positive...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "pull-results",
+  "stage": "10. Measure and learn",
+  "summary": "Pulls campaign metrics (sent, open, reply, interested, bounce, unsubscribe rates) from PlusVibe for one or all active campaigns, flags campaigns that...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "campaign-diagnostics",
+  "stage": "10. Measure and learn",
+  "summary": "Diagnose why a cold email campaign is underperforming.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "diagnose-campaign",
+  "stage": "10. Measure and learn",
+  "summary": "Diagnose a cold email campaign against 8 proven failure patterns, apply the 4-lever fix sequence, and output a prioritized action plan.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "campaign-debrief",
+  "stage": "10. Measure and learn",
+  "summary": "Structured post-campaign learning capture that compounds intelligence over time.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "weekly-gtm-report",
+  "stage": "10. Measure and learn",
+  "summary": "Use when generating weekly GTM performance reports, summarizing pipeline activity, reviewing outreach metrics, or creating executive updates.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "add-learning",
+  "stage": "10. Measure and learn",
+  "summary": "Record a campaign, sales or system lesson so the next session can use it.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "wiki-lint",
+  "stage": "10. Measure and learn",
+  "summary": "Lint a project's wiki/ directory (Karpathy-style LLM Wiki + Dietl lifecycle states): catch orphan pages, missing cross-references, stale claims...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "automation-reliability",
+  "stage": "Production, agents and tools",
+  "summary": "Move GTM scripts, bots and syncs to production and prove they still work: hosting, secrets, retries, idempotency, monitoring and incident response.",
+  "tested": true,
+  "adapted": false
+ },
+ {
+  "name": "gtm-slack-agent",
+  "stage": "Production, agents and tools",
+  "summary": "Design a Slack or MCP agent that answers CRM questions and proposes actions, with permissions, citations, approvals and evals.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "agent-architecture-planner",
+  "stage": "Production, agents and tools",
+  "summary": "Use when designing an autonomous agent, planning agent architecture, building a scheduled automation, or creating a Claude Code agent workflow.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "clay-operations",
+  "stage": "Production, agents and tools",
+  "summary": "Design Clay tables that stay cheap, traceable and maintainable: structure, waterfalls, AI columns, HTTP calls and CRM sync.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "clay-playbooks",
+  "stage": "Production, agents and tools",
+  "summary": "Index and shared harness for the 19 signal playbooks.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "n8n-operations",
+  "stage": "Production, agents and tools",
+  "summary": "Build and run n8n workflows for GTM that survive real traffic: idempotency, error handling, versioning and liveness.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "skill-eval",
+  "stage": "Production, agents and tools",
+  "summary": "Run structured evals against any skill to measure output quality, find regressions, and iterate.",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "prompt-and-skill-refiner",
+  "stage": "Production, agents and tools",
+  "summary": "Improve, clean up, and make directive any prompt, system prompt, or SKILL.md by applying Anthropic's official prompt-engineering best practices...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "anneal-prompt",
+  "stage": "Production, agents and tools",
+  "summary": "Optimize an underperforming prompt using the anneal loop.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "autoresearch",
+  "stage": "Production, agents and tools",
+  "summary": "Run Karpathy-style autoresearch optimization on any content.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "youtube-intelligence",
+  "stage": "Production, agents and tools",
+  "summary": "Scrape YouTube channel transcripts and extract them into structured GTM intelligence documents (infrastructure, campaign playbooks as SOPs, scaling...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "youtube-transcript",
+  "stage": "Production, agents and tools",
+  "summary": "Download YouTube video transcripts when user provides a YouTube URL or asks to download/get/fetch a transcript from YouTube.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "article-extractor",
+  "stage": "Production, agents and tools",
+  "summary": "Extract clean article content from URLs (blog posts, articles, tutorials) and save as readable text.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "signup",
+  "stage": "Growth, product-led and content",
+  "summary": "Optimize signup, registration, account creation, or trial activation flows.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "onboarding",
+  "stage": "Growth, product-led and content",
+  "summary": "Optimize post-signup onboarding, user activation, first-run experience, or time-to-value.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "cro",
+  "stage": "Growth, product-led and content",
+  "summary": "Optimize, improve, or increase conversions on any marketing page or form \u2014 including homepage, landing pages, pricing pages, feature pages, lead...",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "churn-prevention",
+  "stage": "Growth, product-led and content",
+  "summary": "Reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "homepage-audit",
+  "stage": "Growth, product-led and content",
+  "summary": "Full conversion audit for any homepage or landing page.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "seo-audit",
+  "stage": "Growth, product-led and content",
+  "summary": "Audit, review, or diagnose SEO issues on their site.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "ai-seo",
+  "stage": "Growth, product-led and content",
+  "summary": "Optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "programmatic-seo",
+  "stage": "Growth, product-led and content",
+  "summary": "Create SEO-driven pages at scale using templates and data.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "seo-content-writer",
+  "stage": "Growth, product-led and content",
+  "summary": "Researches a target keyword (Keywords Everywhere, Data for SEO), scrapes and analyzes the top 10 results for content gaps, and writes an article...",
+  "tested": false,
+  "adapted": false
+ },
+ {
+  "name": "linkedin-authority-builder",
+  "stage": "Growth, product-led and content",
+  "summary": "Build a LinkedIn content system for thought leadership.",
+  "tested": false,
+  "adapted": true
+ },
+ {
+  "name": "linkedin-profile-optimizer",
+  "stage": "Growth, product-led and content",
+  "summary": "Audit and rewrite your LinkedIn profile to attract the right people.",
+  "tested": false,
+  "adapted": true
+ }
+]
