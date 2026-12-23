@@ -1,0 +1,123 @@
+{
+  "_doc": "Google operator recipes for scripts/serp_search.py. Each recipe answers ONE question per row. {var} placeholders come from CSV columns (or derived: {slug} = domain root, {handle} = instagram handle). Filters run in code AFTER Serper returns, because Google does not reliably honor exclusion operators. 'needs_judge' = a hit is a filter answer only; an LLM judge must clear it before it drives copy.",
+  "recipes": {
+    "careers_page": {
+      "question": "Does the company have a careers page, and does it list open roles?",
+      "query": "site:{domain} (\"careers\" OR \"hiring\")",
+      "fallback_query": "site:{domain}/careers",
+      "filters": {
+        "host_is_domain": true,
+        "url_regex": "careers|jobs|join|hiring|work-with-us|open-roles"
+      },
+      "signal": "count of matching URLs. 1 URL = page exists. 2+ URLs with job-detail paths = roles listed now.",
+      "needs_judge": false
+    },
+    "ats_roles": {
+      "question": "Which ATS hosts their jobs, and how many roles show?",
+      "query": "site:jobs.ashbyhq.com/{slug} OR site:job-boards.greenhouse.io/{slug} OR site:boards.greenhouse.io/{slug} OR site:jobs.lever.co/{slug} OR site:apply.workable.com/{slug}",
+      "filters": {
+        "url_regex": "/{slug}(/|$|\\?)"
+      },
+      "signal": "ATS host of the first hit + count of job-detail URLs.",
+      "needs_judge": false
+    },
+    "ats_by_name": {
+      "question": "Open roles on an ATS when the board slug is unknown.",
+      "query": "(site:jobs.ashbyhq.com OR site:job-boards.greenhouse.io OR site:boards.greenhouse.io OR site:jobs.lever.co OR site:apply.workable.com) \"{company}\"",
+      "filters": {
+        "url_regex": "/{slug}"
+      },
+      "signal": "Same as ats_roles. Use it to discover the slug, then switch to ats_roles.",
+      "needs_judge": false
+    },
+    "workday_roles": {
+      "question": "Enterprise roles on Workday for one title.",
+      "query": "site:myworkdayjobs.com \"{company}\" \"{title}\"",
+      "filters": {
+        "url_regex": "myworkdayjobs\\.com"
+      },
+      "signal": "count of job URLs on the company's own tenant (subdomain = tenant).",
+      "needs_judge": false
+    },
+    "site_keyword": {
+      "question": "Does their own site mention one exact keyword (a standard, tech, certification, program)?",
+      "query": "site:{domain} \"{keyword}\"",
+      "filters": {
+        "host_is_domain": true,
+        "literal": "{keyword}",
+        "drop_hosts": [
+          "community.",
+          "forum.",
+          "forums.",
+          "discuss.",
+          "answers.",
+          "feedback.",
+          "ideas.",
+          "status.",
+          "help.",
+          "preprod.",
+          "staging.",
+          "dev."
+        ]
+      },
+      "signal": "hit + evidence URL. Send the hits to an LLM judge: has, planned or only discusses.",
+      "needs_judge": true
+    },
+    "linkedin_people": {
+      "question": "Who at the company holds one of these titles (fills gaps left by a people database)?",
+      "query": "site:linkedin.com/in \"at {company}\" ({titles_or})",
+      "filters": {
+        "url_regex": "linkedin\\.com/in/",
+        "literal": "{company}"
+      },
+      "signal": "name + title from the result title ('Name - Title at Company').",
+      "needs_judge": true
+    },
+    "linkedin_jobs": {
+      "question": "Is the company hiring this role on LinkedIn Jobs?",
+      "query": "site:linkedin.com/jobs/view \"{company}\" \"{title}\"",
+      "filters": {
+        "url_regex": "-at-{slug}-"
+      },
+      "signal": "count of job URLs whose slug ends '-at-{company}-<id>'.",
+      "needs_judge": false
+    },
+    "linkedin_hiring_posts": {
+      "question": "Are employees posting that they are hiring for a role?",
+      "query": "site:linkedin.com/posts \"{company}\" (\"we're hiring\" OR \"is hiring\") \"{role}\"",
+      "filters": {
+        "url_regex": "linkedin\\.com/posts/"
+      },
+      "signal": "post URL + author slug. Good for a named, human trigger.",
+      "needs_judge": true
+    },
+    "creator_partnerships": {
+      "question": "Is the brand running paid creator partnerships on Instagram?",
+      "query": "site:instagram.com/p/ -inurl:{handle} \"@{handle}\" (\"paid partnership\" OR \"#ad\" OR \"use code\" OR \"#sponsored\")",
+      "reel_query": "(site:instagram.com/p/ OR site:instagram.com/reel/) -inurl:{handle} \"@{handle}\" (\"paid partnership\" OR \"#ad\")",
+      "filters": {
+        "url_regex": "instagram\\.com/(p|reel)/",
+        "drop_path_prefix": "/{handle}/",
+        "literal": "@{handle}"
+      },
+      "signal": "count of creator posts tagging the brand with an ad/code/partnership marker.",
+      "needs_judge": true
+    },
+    "funding_news": {
+      "question": "Which companies announced a raise in a date window?",
+      "query": "site:{news_site} \"raises\" after:{after}",
+      "filters": {},
+      "signal": "article URL + date. Feed the company names into enrichment.",
+      "needs_judge": true
+    },
+    "file_on_site": {
+      "question": "Does the site publish files of one type (decks, price lists, spec sheets)?",
+      "query": "site:{domain} filetype:{filetype}",
+      "filters": {
+        "host_is_domain": true
+      },
+      "signal": "file URLs.",
+      "needs_judge": false
+    }
+  }
+}
