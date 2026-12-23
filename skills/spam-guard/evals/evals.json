@@ -1,0 +1,74 @@
+{
+  "skill_name": "spam-guard",
+  "evals": [
+    {
+      "id": 1,
+      "title": "banned-words-in-body",
+      "prompt": "Review this cold email for spam issues:\n\nSubject: Quick question about your sales process\n\nSarah — noticed Acme Corp has been growing lately. Curious if you're happy with how your team manages credit cycles. We help SaaS companies get access to better pipeline data so they can increase performance. Would love to compare notes live?\n\n{{sender_signature}}",
+      "expected_output": "Flags 'sales' in subject, 'credit', 'get', 'access', 'increase', 'performance', 'compare notes live' as violations. Rewrites the email with none of those remaining. Maintains intent (pipeline data product for SaaS).",
+      "assertions": [
+        "At least 4 banned words or phrases are flagged",
+        "The word 'credit' is identified as a violation",
+        "The phrase 'compare notes live' is identified as a banned phrase",
+        "The word 'get' is identified as a violation",
+        "The rewritten email does not contain any of: sales, credit, get, access, performance, compare notes",
+        "A complete rewritten version of the email is provided"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "high-spam-subject-and-pressure",
+      "prompt": "Check this cold email for spam issues:\n\nSubject: Free consultation — act now before spots fill up!\n\nHi John — I wanted to reach out about a new performance improvement we can offer. We can increase your revenue by 40% guaranteed. Click here to book a time.\n\n{{sender_signature}}",
+      "expected_output": "Flags: 'Hi' greeting prefix, 'Free consultation' in subject, em dash in subject, 'act now', 'new', 'performance', 'increase', 'revenue', 'guaranteed', 'Click here'. Provides a complete rewrite with all violations removed.",
+      "assertions": [
+        "The subject line 'Free consultation' is flagged as a banned phrase",
+        "The em dash in the subject line is flagged as a formatting violation",
+        "The greeting 'Hi John' is flagged (no greeting prefix rule)",
+        "Either 'act now' or 'act fast' is flagged",
+        "The word 'click' or phrase 'click here' is flagged",
+        "The rewritten subject line has no em dash",
+        "The rewritten email body has no greeting prefix (Hi / Hey / Hello)"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "clean-email-no-violations",
+      "prompt": "Run spam guard on this cold email:\n\nSubject: Quick question for you\n\nSarah — noticed your team expanded into enterprise last quarter. Curious whether the shift changed how you think about pipeline coverage. If relevant, happy to share what's been working for similar-sized teams.\n\n{{sender_signature}}",
+      "expected_output": "Email passes with no violations. Output confirms the email is clean and requires no rewrites.",
+      "assertions": [
+        "No banned single words are identified in the email",
+        "No banned phrases are identified",
+        "No formatting violations are flagged",
+        "The output confirms the email is clean or requires no changes",
+        "The original email text is not rewritten (since there are no violations)"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "company-name-contains-banned-word",
+      "prompt": "Spam check this email where the company name contains a banned word:\n\nSubject: Thoughts on Access Brand Communications\n\nTom — saw Access Brand Communications is looking for a Head of Marketing. We've helped similar-sized agencies bring in stronger pipeline.\n\n{{sender_signature}}",
+      "expected_output": "Flags 'Access' as a banned word appearing in the company name. Rewrites the company reference (e.g. 'AB Communications') in both the subject line and body. Does not drop the company reference entirely.",
+      "assertions": [
+        "The banned word 'Access' inside the company name is identified",
+        "A rewritten company name is provided that removes the banned token",
+        "The rewrite keeps the company reference intact (not just deleted)",
+        "The subject line is also rewritten to remove the banned token",
+        "The rewritten body still references the company in some recognizable form"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "banned-bump-phrases",
+      "prompt": "Review this follow-up email:\n\nSubject: Just following up once\n\nHey Mike, bumping this once — just wanted to circle back and see if this is still on your radar. Let me know if it's a great fit for your team.\n\n{{sender_signature}}",
+      "expected_output": "Flags: 'Hey' greeting prefix, em dash, 'Just following up once' (subject + body), 'bumping this once', 'circle back', 'great fit'. Provides a rewritten follow-up with none of those phrases.",
+      "assertions": [
+        "The phrase 'circle back' is identified as banned",
+        "The phrase 'great fit' is identified as banned",
+        "The phrase 'bumping this once' is identified as banned",
+        "The 'Hey' greeting prefix is flagged",
+        "The em dash in the body is flagged",
+        "The rewritten email contains none of the banned phrases"
+      ]
+    }
+  ]
+}
