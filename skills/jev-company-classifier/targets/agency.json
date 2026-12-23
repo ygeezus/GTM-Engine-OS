@@ -1,0 +1,294 @@
+{
+  "name": "agency",
+  "version": "1.2.0",
+  "description": "An agency or studio whose main business is producing creative work (ads, brand identity, design, video, photo, content, social) for OTHER companies' brands.",
+  "_thresholds_note": "Starting values. Tune them on companies you have labelled yourself before you act on a result.",
+  "thresholds": {
+    "hit": 0.7,
+    "no": 0.3,
+    "wrong_company_hit": 0.7,
+    "type_confidence": 0.6,
+    "type_disagree_confidence": 0.7,
+    "min_text_chars": 200,
+    "min_description_chars": 40,
+    "_status": "PLACEHOLDER"
+  },
+  "code_gates": {
+    "_note": "Site status rules. The script reads the site_status enum from company-icp-classifier/scripts/classify.py at start and stops if an enum value has no rule here, so the two lists cannot drift. 'code_gate' = no Jev call (insufficient_data). 'drop_page' = ignore page text and judge on company data (an unreadable or moved site is not evidence against the company, target_fit.md rule 1). 'use_page' = normal.",
+    "upstream_enum_file": "skills/company-icp-classifier/scripts/classify.py",
+    "site_status_rules": {
+      "live": "use_page",
+      "thin_content": "drop_page",
+      "parked_or_for_sale": "code_gate",
+      "dead_or_error": "drop_page",
+      "blocked": "drop_page",
+      "redirected_elsewhere": "drop_page",
+      "parked": "code_gate",
+      "for_sale": "code_gate",
+      "dead": "drop_page",
+      "ok": "use_page",
+      "thin": "drop_page",
+      "unknown": "use_page"
+    },
+    "site_status_columns": [
+      "web_site_status",
+      "site_status"
+    ]
+  },
+  "state_fields": {
+    "_note": "N2: company_data holds only third-party firmographic fields (Blitz, Apollo, LinkedIn). Website-derived columns (web_summary, web_specialties, web_primary_offering, written by /company-icp-classifier from the site) belong to the site source as page.profile.",
+    "company.name": [
+      "company_name_cleaned",
+      "company_name",
+      "name"
+    ],
+    "company.industry_label": [
+      "company_industry",
+      "industry"
+    ],
+    "company.size_band": [
+      "employee_band",
+      "company_employee_range",
+      "company_employees",
+      "employee_count",
+      "headcount"
+    ],
+    "company.country": [
+      "country",
+      "company_hq"
+    ],
+    "company.description": [
+      "company_description",
+      "company_about",
+      "linkedin_description",
+      "description"
+    ],
+    "company.specialties": [
+      "company_specialties",
+      "specialties"
+    ],
+    "page.text": [
+      "homepage_text",
+      "page_text",
+      "website_text",
+      "web_text"
+    ],
+    "page.profile.summary": [
+      "web_summary"
+    ],
+    "page.profile.specialties": [
+      "web_specialties"
+    ],
+    "page.profile.primary_offering": [
+      "web_primary_offering"
+    ]
+  },
+  "_wording_note": "{fields} becomes the field paths of the source that a question reads, for example `company.description` or `page.text`. {company} becomes `company.name`, or `company.domain` when the name is blank.",
+  "source_gates": {
+    "_note": "Asked once per available source (company_data, site), in the same request. Code combines them with the target_fit.md rule: company data is primary, website corroborates, a disagreement is a conflict.",
+    "is_agency": {
+      "instructions": "Do {fields} describe this company as an agency or studio, meaning a firm that does work for other companies as a paid service?",
+      "criteria": {
+        "true": "The text calls the company an agency, studio, production company or firm, and describes projects it does for clients.",
+        "false": "The text describes a brand, retailer, software or platform vendor, media owner, publisher, staffing firm, manufacturer, printer, venue, school, association or directory, even if it uses the word agency."
+      }
+    },
+    "sells_services_to_clients": {
+      "instructions": "According to {fields}, when a customer pays this company, does the customer get work that this company's own people make for the customer's brand?",
+      "criteria": {
+        "true": "The deliverable is services or creative work made for a client, such as campaigns, designs, videos, content or strategy.",
+        "false": "The deliverable is the company's own product, software licence, ad space, placed staff, printed goods or event space."
+      }
+    },
+    "says_what_customer_gets": {
+      "instructions": "Do {fields} say what a customer receives when they pay this company?",
+      "criteria": {
+        "true": "The text names the product, service or deliverable that a customer pays for.",
+        "false": "The text names no product, service or deliverable, for example it is only a slogan, a name, an address or a list of industries."
+      }
+    }
+  },
+  "shared_gates": {
+    "wrong_company_or_parked": {
+      "instructions": "Is `page.text` a parked page, a domain-for-sale listing, a registrar placeholder, or text about a business that is not {company}?",
+      "criteria": {
+        "true": "The page sells the domain, is a placeholder, or describes a different company than {company}.",
+        "false": "The page is this company's own site and describes {company}."
+      },
+      "needs": "page_text"
+    },
+    "sells_own_product": {
+      "instructions": "Do {fields} present a software product, app, platform or physical product that this company itself sells?",
+      "criteria": {
+        "true": "The company sells its own software, platform, app or goods, for example with pricing plans, sign up, add to cart or a product catalog.",
+        "false": "The company sells services only, or the text names no product of its own."
+      }
+    }
+  },
+  "type_question": {
+    "instructions": {
+      "question": "Which label best describes what this company mainly sells, based on {fields}?",
+      "focus": "Judge the main thing it sells to clients, not every service it mentions. A list of industries served is not a focus."
+    },
+    "options": {
+      "advertising_agency": {
+        "class": "creative",
+        "what": "An advertising or full-service creative agency that makes campaigns and ads for client brands",
+        "not_for": "Media buying only, or a brand that advertises its own products",
+        "examples": [
+          "Integrated creative agency for global brands",
+          "We create campaigns that move people"
+        ]
+      },
+      "branding_design_studio": {
+        "class": "creative",
+        "what": "A branding, identity, graphic, packaging or design studio that designs for client brands",
+        "not_for": "A web or app development shop whose work is code",
+        "examples": [
+          "Brand identity and packaging design studio",
+          "Independent design agency"
+        ]
+      },
+      "video_photo_production": {
+        "class": "creative",
+        "what": "A video, film, photo, motion, animation or CGI production company that produces for client brands",
+        "not_for": "A broadcaster, streaming service or publisher that owns the channel",
+        "examples": [
+          "Commercial video production for brands",
+          "Product photography and CGI studio"
+        ]
+      },
+      "content_social_creative": {
+        "class": "creative",
+        "what": "A content, social media or influencer creative agency that produces posts, videos and assets for client brands",
+        "not_for": "A creator who makes content only for their own channel",
+        "examples": [
+          "Social-first content studio for DTC brands",
+          "We produce TikTok and Reels content for brands"
+        ]
+      },
+      "digital_marketing_with_creative": {
+        "class": "creative",
+        "what": "A digital or full-service marketing agency whose services include creative production (ads, design, video or content) for clients",
+        "not_for": "A marketing agency that only does SEO, paid media, PR or consulting with no creative production",
+        "examples": [
+          "Full-service digital agency: strategy, creative, social and paid",
+          "Performance creative for ecommerce brands"
+        ]
+      },
+      "pr_communications_only": {
+        "class": "non_creative_agency",
+        "what": "A PR, communications or reputation agency whose services are media relations and publicity, with no creative production",
+        "not_for": "An agency that also makes campaigns, design or video for clients",
+        "examples": [
+          "Public relations and media relations firm"
+        ]
+      },
+      "seo_or_paid_media_only": {
+        "class": "non_creative_agency",
+        "what": "An SEO, search, PPC, paid-media buying or performance agency whose services include no creative production",
+        "not_for": "An agency that also produces ad creative, design or video for clients",
+        "examples": [
+          "Google Ads management agency",
+          "SEO and link building services"
+        ]
+      },
+      "consultancy_or_lead_gen": {
+        "class": "non_creative_agency",
+        "what": "A marketing consultancy, strategy firm, lead-generation or outbound agency with no creative production",
+        "not_for": "A creative agency that also offers strategy",
+        "examples": [
+          "Growth strategy consulting",
+          "Business-to-business lead generation and appointment setting"
+        ]
+      },
+      "in_house_brand": {
+        "class": "not_agency",
+        "what": "A brand or retailer that makes creative only for its own products",
+        "not_for": "An agency that makes creative for client brands",
+        "examples": [
+          "Shop our new collection",
+          "Our skincare range"
+        ]
+      },
+      "software_vendor": {
+        "class": "not_agency",
+        "what": "A software, SaaS or platform company, including martech, adtech and AI creative tools, even if it serves agencies",
+        "not_for": "An agency that uses software to deliver client work",
+        "examples": [
+          "Start your free trial",
+          "The platform for creative teams"
+        ]
+      },
+      "media_owner": {
+        "class": "not_agency",
+        "what": "A media owner, publisher, streaming service or broadcaster that sells ad space rather than creative",
+        "not_for": "A production company that makes content for client brands",
+        "examples": [
+          "Advertise with us",
+          "Our audience of millions of readers"
+        ]
+      },
+      "staffing_agency": {
+        "class": "not_agency",
+        "what": "A staffing, recruiting or talent agency, including creative staffing",
+        "not_for": "A creative agency that is hiring",
+        "examples": [
+          "We place creative talent at top brands"
+        ]
+      },
+      "dev_shop": {
+        "class": "not_agency",
+        "what": "A web or app development or IT services shop whose work is code, not creative",
+        "not_for": "A design studio that also builds websites",
+        "examples": [
+          "Custom software development",
+          "Web and mobile app development"
+        ]
+      },
+      "print_or_fabrication": {
+        "class": "not_agency",
+        "what": "A manufacturer, printer or fabrication shop, for example signage, packaging printing or promo products",
+        "not_for": "A packaging design studio",
+        "examples": [
+          "Large-format printing and signage"
+        ]
+      },
+      "venue_school_or_directory": {
+        "class": "not_agency",
+        "what": "An event venue, school, association or directory of agencies",
+        "not_for": "An agency listed in a directory",
+        "examples": [
+          "Find the best agencies near you",
+          "Advertising courses and certificates"
+        ]
+      },
+      "other": {
+        "class": "escape",
+        "what": "A real business that fits none of the labels above"
+      },
+      "cannot_tell": {
+        "class": "escape",
+        "what": "The text does not say enough about what the company sells to decide"
+      }
+    }
+  },
+  "service_nouls": {
+    "_note": "One Noul per creative service, so a multi-service shop (for example PR plus video) can still pass. Each Noul asks for a main service, which ports focus_required = primary_or_major.",
+    "instructions_template": {
+      "service": "{what}",
+      "question": "Do {fields} present `service` as one of this company's main services for clients, not a passing mention or one item in a long list with no weight?"
+    },
+    "criteria": {
+      "true": "The text gives the service clear weight as a main or major service the company sells to clients.",
+      "false": "The service is absent, appears only in passing, or is one item in a long list with no weight."
+    },
+    "services": [
+      "advertising_agency",
+      "branding_design_studio",
+      "video_photo_production",
+      "content_social_creative",
+      "digital_marketing_with_creative"
+    ]
+  }
+}
