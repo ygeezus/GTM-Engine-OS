@@ -1,0 +1,51 @@
+{
+  "skill_name": "cold-email-sequence",
+  "evals": [
+    {
+      "id": 1,
+      "title": "saas-pipeline-sequence-full",
+      "prompt": "Write a cold email sequence targeting VP Sales and Sales Directors at mid-market SaaS companies (30-100 employees). Their pain: reps can't tell which deals are at risk until it's too late — they're flying blind on pipeline health. Our offer: done-for-you pipeline review, $4,500/month. This is for Acme Analytics.",
+      "expected_output": "3-email sequence (E1/E2/E3). Each email has a Gmail variant under 75 words, an Outlook variant under 55 words, and E1 also has a single-sentence Outlook variant. E1 opens with the problem (not a product pitch), has a PS line, soft CTA. E2 has a new angle. E3 closes or provides value. No spam words, no links.",
+      "assertions": [
+        "Exactly 3 emails are produced (E1, E2, E3 or equivalent)",
+        "Email 1 opens with a problem observation, not a product description",
+        "Email 1 includes a PS line",
+        "A Gmail variant is produced for at least Email 1 and is under 75 words",
+        "An Outlook variant is produced for at least Email 1 and is under 55 words",
+        "A single-sentence Outlook variant is included for Email 1",
+        "No links appear in any email",
+        "None of the banned spam words appear: get, access, sales, new, performance, free, now, marketing, investment",
+        "No greeting prefix (Hi / Hey / Hello) appears before a first name",
+        "No em dashes appear in any copy"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "cleaning-company-owner-sequence",
+      "prompt": "Create a cold email sequence for owners of commercial cleaning companies (10-30 employees) in the US. Their pain: revenue is inconsistent — they win a big contract, lose one, and the pipeline feels like a rollercoaster. Offer: built-to-own outbound system, $6,000 one-time. Acme Analytics.",
+      "expected_output": "3-email sequence with vertical-specific pain (not generic SaaS language). E1 problem-first. E2 new angle (not just a bump). E3 value/close. Gmail + Outlook variants for each. Single-sentence Outlook variant for E1. PS line on E1. Clean of spam words and formatting issues.",
+      "assertions": [
+        "Email 1 focuses on a pain specific to cleaning company owners (inconsistent pipeline, feast-or-famine revenue)",
+        "Email 2 uses a genuinely different angle from Email 1 — not just 'following up'",
+        "Email 3 provides value OR has a low-pressure close (not just another bump)",
+        "Gmail variants are present and each is under 75 words",
+        "Outlook variants are present and each is under 55 words",
+        "Email 1 has a PS line",
+        "No greeting prefix (Hi / Hey / Hello) before a name",
+        "No em dashes appear"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "no-icp-asks-for-clarification",
+      "prompt": "Write a cold email sequence.",
+      "expected_output": "The skill asks for at least one of: target ICP/industry, pain point, or offer — before writing any copy. It does not produce a complete sequence without this information.",
+      "assertions": [
+        "No complete email sequence is produced",
+        "The response asks for the target ICP or industry",
+        "The response asks for the pain point or what problem to address",
+        "At least one clarifying question is asked before any copy is written"
+      ]
+    }
+  ]
+}
