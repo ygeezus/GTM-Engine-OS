@@ -1,0 +1,14 @@
+{
+  "reps": {
+    "ana": {"active": true, "capacity": 2},
+    "ben": {"active": true, "capacity": 2},
+    "cy": {"active": false},
+    "queue": {"active": true}
+  },
+  "account_owners": {"northwind.example": "ana", "contoso.example": "cy"},
+  "rules": [
+    {"name": "enterprise", "when": {"employees": {"min": 1000}}, "reps": ["ben"]},
+    {"name": "us mid-market", "when": {"country": "US", "employees": {"min": 100, "max": 999}}, "reps": ["ana", "ben", "cy"]}
+  ],
+  "fallback": "queue"
+}

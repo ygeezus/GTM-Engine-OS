@@ -1,0 +1,8 @@
+[
+  {"id": "L1", "domain": "northwind.example", "employees": 5000, "country": "US"},
+  {"id": "L2", "domain": "fabrikam.example", "employees": 5000, "country": "DE"},
+  {"id": "L3", "domain": "contoso.example", "employees": 300, "country": "US"},
+  {"id": "L4", "domain": "fabrikam.example", "employees": 5000, "country": "DE"},
+  {"id": "L5", "domain": "litware.example", "employees": 300, "country": "US"},
+  {"id": "L6", "domain": "tailspin.example", "country": "US"}
+]
