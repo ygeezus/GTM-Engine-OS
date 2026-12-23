@@ -1,0 +1,14 @@
+email,first_name,last_name,company_name,company_domain,expected,note
+jane.doe@acme.com,Jane,Doe,Acme,acme.com,match,first.last same domain
+jdoe@acme.com,Jane,Doe,Acme,acme.com,match,flast
+jane@eu.acme.com,Jane,Doe,Acme,acme.com,match,subdomain + first
+jose.garcia@acme.com,José,García,Acme,acme.com,match,accent folding
+info@acme.com,Jane,Doe,Acme,acme.com,role_account,role inbox
+jane.doe@gmail.com,Jane,Doe,Acme,acme.com,freemail,personal email
+jane.doe@acme,Jane,Doe,Acme,acme.com,invalid,bad syntax
+bob.smith@acme.com,Robert,Smith,Acme,acme.com,likely_match,nickname -> model
+mark.jones@acme.com,Jane,Doe,Acme,acme.com,mismatch,another person -> model
+jane.doe@deloitte.co.uk,Jane,Doe,Deloitte,deloitte.com,likely_match,country domain -> model
+jane.doe@meta.com,Jane,Doe,Facebook,facebook.com,likely_match,rebrand -> model
+jane.doe@hubspot.com,Jane,Doe,Salesforce,salesforce.com,mismatch,other employer -> model
+alex@acme.com,,,Acme,acme.com,no_name,no name
