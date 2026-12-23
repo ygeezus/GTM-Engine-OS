@@ -1,0 +1,7 @@
+[
+  {"name": "Northwind", "fit": "A", "signals": [{"type": "hiring_role", "date": "2026-01-05"}, {"type": "funding", "date": "2025-12-01"}]},
+  {"name": "Fabrikam", "fit": "A", "signals": [{"type": "hiring_role", "date": "2026-01-05"}, {"type": "hiring_surge", "date": "2026-01-05"}]},
+  {"name": "Contoso", "fit": "D", "signals": [{"type": "usage_spike", "date": "2026-01-14"}, {"type": "funding", "date": "2026-01-10"}]},
+  {"name": "Litware", "fit": "B", "signals": [{"type": "funding", "date": "2024-12-01"}]},
+  {"name": "Tailspin", "fit": "B", "signals": [{"type": "funding", "date": null}]}
+]
