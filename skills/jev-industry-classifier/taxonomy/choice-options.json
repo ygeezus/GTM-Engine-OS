@@ -1,0 +1,1470 @@
+{
+ "source": "https://learn.microsoft.com/en-us/linkedin/shared/references/reference-tables/industry-codes-v2",
+ "built": "2026-10-19",
+ "expand": [
+  "Technology, Information and Internet",
+  "Media and Telecommunications",
+  "IT Services and IT Consulting",
+  "Business Consulting and Services",
+  "Advertising Services",
+  "Design Services",
+  "Research Services",
+  "Legal Services",
+  "Engineering Services",
+  "Staffing and Recruiting",
+  "Capital Markets",
+  "Credit Intermediation",
+  "Insurance",
+  "Funds and Trusts",
+  "Medical Practices",
+  "Food and Beverage Manufacturing",
+  "Food and Beverage Services",
+  "Real Estate"
+ ],
+ "sector_count": 20,
+ "industry_count": 230,
+ "sectors": {
+  "Accommodation Services": {
+   "id": 2190
+  },
+  "Administrative and Support Services": {
+   "id": 1912
+  },
+  "Construction": {
+   "id": 48
+  },
+  "Consumer Services": {
+   "id": 91
+  },
+  "Education": {
+   "id": 1999
+  },
+  "Entertainment Providers": {
+   "id": 28
+  },
+  "Farming, Ranching, Forestry": {
+   "id": 201
+  },
+  "Financial Services": {
+   "id": 43
+  },
+  "Government Administration": {
+   "id": 75
+  },
+  "Holding Companies": {
+   "id": 1905
+  },
+  "Hospitals and Health Care": {
+   "id": 14
+  },
+  "Manufacturing": {
+   "id": 25
+  },
+  "Oil, Gas, and Mining": {
+   "id": 332
+  },
+  "Professional Services": {
+   "id": 1810
+  },
+  "Real Estate and Equipment Rental Services": {
+   "id": 1757
+  },
+  "Retail": {
+   "id": 27
+  },
+  "Technology, Information and Media": {
+   "id": 1594
+  },
+  "Transportation, Logistics, Supply Chain and Storage": {
+   "id": 116
+  },
+  "Utilities": {
+   "id": 59
+  },
+  "Wholesale": {
+   "id": 133
+  }
+ },
+ "industries": {
+  "Food and Beverage Services": {
+   "id": 34,
+   "sector": "Accommodation Services",
+   "parent": "Accommodation Services",
+   "depth": 2
+  },
+  "Bars, Taverns, and Nightclubs": {
+   "id": 2217,
+   "sector": "Accommodation Services",
+   "parent": "Food and Beverage Services",
+   "depth": 3
+  },
+  "Caterers": {
+   "id": 2212,
+   "sector": "Accommodation Services",
+   "parent": "Food and Beverage Services",
+   "depth": 3
+  },
+  "Mobile Food Services": {
+   "id": 2214,
+   "sector": "Accommodation Services",
+   "parent": "Food and Beverage Services",
+   "depth": 3
+  },
+  "Restaurants": {
+   "id": 32,
+   "sector": "Accommodation Services",
+   "parent": "Food and Beverage Services",
+   "depth": 3
+  },
+  "Hospitality": {
+   "id": 31,
+   "sector": "Accommodation Services",
+   "parent": "Accommodation Services",
+   "depth": 2
+  },
+  "Collection Agencies": {
+   "id": 1938,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Events Services": {
+   "id": 110,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Facilities Services": {
+   "id": 122,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Fundraising": {
+   "id": 101,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Office Administration": {
+   "id": 1916,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Security and Investigations": {
+   "id": 121,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Staffing and Recruiting": {
+   "id": 104,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Executive Search Services": {
+   "id": 1923,
+   "sector": "Administrative and Support Services",
+   "parent": "Staffing and Recruiting",
+   "depth": 3
+  },
+  "Temporary Help Services": {
+   "id": 1925,
+   "sector": "Administrative and Support Services",
+   "parent": "Staffing and Recruiting",
+   "depth": 3
+  },
+  "Telephone Call Centers": {
+   "id": 1931,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Translation and Localization": {
+   "id": 108,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Travel Arrangements": {
+   "id": 30,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Writing and Editing": {
+   "id": 103,
+   "sector": "Administrative and Support Services",
+   "parent": "Administrative and Support Services",
+   "depth": 2
+  },
+  "Building Construction": {
+   "id": 406,
+   "sector": "Construction",
+   "parent": "Construction",
+   "depth": 2
+  },
+  "Civil Engineering": {
+   "id": 51,
+   "sector": "Construction",
+   "parent": "Construction",
+   "depth": 2
+  },
+  "Specialty Trade Contractors": {
+   "id": 435,
+   "sector": "Construction",
+   "parent": "Construction",
+   "depth": 2
+  },
+  "Civic and Social Organizations": {
+   "id": 90,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "Household Services": {
+   "id": 2318,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "Non-profit Organizations": {
+   "id": 100,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "Personal and Laundry Services": {
+   "id": 2258,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "Philanthropic Fundraising Services": {
+   "id": 131,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "Religious Institutions": {
+   "id": 89,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "Repair and Maintenance": {
+   "id": 2225,
+   "sector": "Consumer Services",
+   "parent": "Consumer Services",
+   "depth": 2
+  },
+  "E-Learning Providers": {
+   "id": 132,
+   "sector": "Education",
+   "parent": "Education",
+   "depth": 2
+  },
+  "Higher Education": {
+   "id": 68,
+   "sector": "Education",
+   "parent": "Education",
+   "depth": 2
+  },
+  "Primary and Secondary Education": {
+   "id": 67,
+   "sector": "Education",
+   "parent": "Education",
+   "depth": 2
+  },
+  "Professional Training and Coaching": {
+   "id": 105,
+   "sector": "Education",
+   "parent": "Education",
+   "depth": 2
+  },
+  "Technical and Vocational Training": {
+   "id": 2018,
+   "sector": "Education",
+   "parent": "Education",
+   "depth": 2
+  },
+  "Artists and Writers": {
+   "id": 38,
+   "sector": "Entertainment Providers",
+   "parent": "Entertainment Providers",
+   "depth": 2
+  },
+  "Museums, Historical Sites, and Zoos": {
+   "id": 37,
+   "sector": "Entertainment Providers",
+   "parent": "Entertainment Providers",
+   "depth": 2
+  },
+  "Musicians": {
+   "id": 115,
+   "sector": "Entertainment Providers",
+   "parent": "Entertainment Providers",
+   "depth": 2
+  },
+  "Performing Arts and Spectator Sports": {
+   "id": 2130,
+   "sector": "Entertainment Providers",
+   "parent": "Entertainment Providers",
+   "depth": 2
+  },
+  "Recreational Facilities": {
+   "id": 40,
+   "sector": "Entertainment Providers",
+   "parent": "Entertainment Providers",
+   "depth": 2
+  },
+  "Farming": {
+   "id": 63,
+   "sector": "Farming, Ranching, Forestry",
+   "parent": "Farming, Ranching, Forestry",
+   "depth": 2
+  },
+  "Forestry and Logging": {
+   "id": 298,
+   "sector": "Farming, Ranching, Forestry",
+   "parent": "Farming, Ranching, Forestry",
+   "depth": 2
+  },
+  "Ranching and Fisheries": {
+   "id": 256,
+   "sector": "Farming, Ranching, Forestry",
+   "parent": "Farming, Ranching, Forestry",
+   "depth": 2
+  },
+  "Capital Markets": {
+   "id": 129,
+   "sector": "Financial Services",
+   "parent": "Financial Services",
+   "depth": 2
+  },
+  "Investment Advice": {
+   "id": 1720,
+   "sector": "Financial Services",
+   "parent": "Capital Markets",
+   "depth": 3
+  },
+  "Investment Banking": {
+   "id": 45,
+   "sector": "Financial Services",
+   "parent": "Capital Markets",
+   "depth": 3
+  },
+  "Investment Management": {
+   "id": 46,
+   "sector": "Financial Services",
+   "parent": "Capital Markets",
+   "depth": 3
+  },
+  "Securities and Commodity Exchanges": {
+   "id": 1713,
+   "sector": "Financial Services",
+   "parent": "Capital Markets",
+   "depth": 3
+  },
+  "Venture Capital and Private Equity Principals": {
+   "id": 106,
+   "sector": "Financial Services",
+   "parent": "Capital Markets",
+   "depth": 3
+  },
+  "Credit Intermediation": {
+   "id": 1673,
+   "sector": "Financial Services",
+   "parent": "Financial Services",
+   "depth": 2
+  },
+  "Banking": {
+   "id": 41,
+   "sector": "Financial Services",
+   "parent": "Credit Intermediation",
+   "depth": 3
+  },
+  "International Trade and Development": {
+   "id": 141,
+   "sector": "Financial Services",
+   "parent": "Credit Intermediation",
+   "depth": 3
+  },
+  "Loan Brokers": {
+   "id": 1696,
+   "sector": "Financial Services",
+   "parent": "Credit Intermediation",
+   "depth": 3
+  },
+  "Savings Institutions": {
+   "id": 1678,
+   "sector": "Financial Services",
+   "parent": "Credit Intermediation",
+   "depth": 3
+  },
+  "Funds and Trusts": {
+   "id": 1742,
+   "sector": "Financial Services",
+   "parent": "Financial Services",
+   "depth": 2
+  },
+  "Insurance and Employee Benefit Funds": {
+   "id": 1743,
+   "sector": "Financial Services",
+   "parent": "Funds and Trusts",
+   "depth": 3
+  },
+  "Pension Funds": {
+   "id": 1745,
+   "sector": "Financial Services",
+   "parent": "Funds and Trusts",
+   "depth": 3
+  },
+  "Trusts and Estates": {
+   "id": 1750,
+   "sector": "Financial Services",
+   "parent": "Funds and Trusts",
+   "depth": 3
+  },
+  "Insurance": {
+   "id": 42,
+   "sector": "Financial Services",
+   "parent": "Financial Services",
+   "depth": 2
+  },
+  "Claims Adjusting, Actuarial Services": {
+   "id": 1738,
+   "sector": "Financial Services",
+   "parent": "Insurance",
+   "depth": 3
+  },
+  "Insurance Agencies and Brokerages": {
+   "id": 1737,
+   "sector": "Financial Services",
+   "parent": "Insurance",
+   "depth": 3
+  },
+  "Insurance Carriers": {
+   "id": 1725,
+   "sector": "Financial Services",
+   "parent": "Insurance",
+   "depth": 3
+  },
+  "Administration of Justice": {
+   "id": 73,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Economic Programs": {
+   "id": 2375,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Environmental Quality Programs": {
+   "id": 388,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Health and Human Services": {
+   "id": 2353,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Housing and Community Development": {
+   "id": 2369,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Military and International Affairs": {
+   "id": 2391,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Public Policy Offices": {
+   "id": 79,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Space Research and Technology": {
+   "id": 3089,
+   "sector": "Government Administration",
+   "parent": "Government Administration",
+   "depth": 2
+  },
+  "Community Services": {
+   "id": 2115,
+   "sector": "Hospitals and Health Care",
+   "parent": "Hospitals and Health Care",
+   "depth": 2
+  },
+  "Hospitals": {
+   "id": 2081,
+   "sector": "Hospitals and Health Care",
+   "parent": "Hospitals and Health Care",
+   "depth": 2
+  },
+  "Individual and Family Services": {
+   "id": 88,
+   "sector": "Hospitals and Health Care",
+   "parent": "Hospitals and Health Care",
+   "depth": 2
+  },
+  "Medical Practices": {
+   "id": 13,
+   "sector": "Hospitals and Health Care",
+   "parent": "Hospitals and Health Care",
+   "depth": 2
+  },
+  "Alternative Medicine": {
+   "id": 125,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Ambulance Services": {
+   "id": 2077,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Chiropractors": {
+   "id": 2048,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Dentists": {
+   "id": 2045,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Family Planning Centers": {
+   "id": 2060,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Home Health Care Services": {
+   "id": 2074,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Medical and Diagnostic Laboratories": {
+   "id": 2069,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Mental Health Care": {
+   "id": 139,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Optometrists": {
+   "id": 2050,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Outpatient Care Centers": {
+   "id": 2063,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Physical, Occupational and Speech Therapists": {
+   "id": 2054,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Physicians": {
+   "id": 2040,
+   "sector": "Hospitals and Health Care",
+   "parent": "Medical Practices",
+   "depth": 3
+  },
+  "Nursing Homes and Residential Care Facilities": {
+   "id": 2091,
+   "sector": "Hospitals and Health Care",
+   "parent": "Hospitals and Health Care",
+   "depth": 2
+  },
+  "Apparel Manufacturing": {
+   "id": 598,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Appliances, Electrical, and Electronics Manufacturing": {
+   "id": 112,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Chemical Manufacturing": {
+   "id": 54,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Climate Technology Product Manufacturing": {
+   "id": 3251,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Computers and Electronics Manufacturing": {
+   "id": 24,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Fabricated Metal Products": {
+   "id": 840,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Food and Beverage Manufacturing": {
+   "id": 23,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Breweries": {
+   "id": 562,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Distilleries": {
+   "id": 564,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Wineries": {
+   "id": 2500,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Animal Feed Manufacturing": {
+   "id": 481,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Baked Goods Manufacturing": {
+   "id": 529,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Beverage Manufacturing": {
+   "id": 142,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Dairy Product Manufacturing": {
+   "id": 65,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Fruit and Vegetable Preserves Manufacturing": {
+   "id": 504,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Meat Products Manufacturing": {
+   "id": 521,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Seafood Product Manufacturing": {
+   "id": 528,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Sugar and Confectionery Product Manufacturing": {
+   "id": 495,
+   "sector": "Manufacturing",
+   "parent": "Food and Beverage Manufacturing",
+   "depth": 3
+  },
+  "Furniture and Home Furnishings Manufacturing": {
+   "id": 26,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Glass, Ceramics and Concrete Manufacturing": {
+   "id": 145,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Leather Product Manufacturing": {
+   "id": 616,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Machinery Manufacturing": {
+   "id": 55,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Medical Equipment Manufacturing": {
+   "id": 17,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Oil and Coal Product Manufacturing": {
+   "id": 679,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Paper and Forest Product Manufacturing": {
+   "id": 61,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Plastics and Rubber Product Manufacturing": {
+   "id": 743,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Primary Metal Manufacturing": {
+   "id": 807,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Printing Services": {
+   "id": 83,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Sporting Goods Manufacturing": {
+   "id": 20,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Textile Manufacturing": {
+   "id": 60,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Tobacco Manufacturing": {
+   "id": 21,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Transportation Equipment Manufacturing": {
+   "id": 1029,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Wood Product Manufacturing": {
+   "id": 784,
+   "sector": "Manufacturing",
+   "parent": "Manufacturing",
+   "depth": 2
+  },
+  "Mining": {
+   "id": 56,
+   "sector": "Oil, Gas, and Mining",
+   "parent": "Oil, Gas, and Mining",
+   "depth": 2
+  },
+  "Oil and Gas": {
+   "id": 57,
+   "sector": "Oil, Gas, and Mining",
+   "parent": "Oil, Gas, and Mining",
+   "depth": 2
+  },
+  "Accounting": {
+   "id": 47,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Advertising Services": {
+   "id": 80,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Government Relations Services": {
+   "id": 148,
+   "sector": "Professional Services",
+   "parent": "Advertising Services",
+   "depth": 3
+  },
+  "Public Relations and Communications Services": {
+   "id": 98,
+   "sector": "Professional Services",
+   "parent": "Advertising Services",
+   "depth": 3
+  },
+  "Market Research": {
+   "id": 97,
+   "sector": "Professional Services",
+   "parent": "Advertising Services",
+   "depth": 3
+  },
+  "Architecture and Planning": {
+   "id": 50,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Business Consulting and Services": {
+   "id": 11,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Environmental Services": {
+   "id": 86,
+   "sector": "Professional Services",
+   "parent": "Business Consulting and Services",
+   "depth": 3
+  },
+  "Human Resources Services": {
+   "id": 137,
+   "sector": "Professional Services",
+   "parent": "Business Consulting and Services",
+   "depth": 3
+  },
+  "Marketing Services": {
+   "id": 1862,
+   "sector": "Professional Services",
+   "parent": "Business Consulting and Services",
+   "depth": 3
+  },
+  "Operations Consulting": {
+   "id": 2401,
+   "sector": "Professional Services",
+   "parent": "Business Consulting and Services",
+   "depth": 3
+  },
+  "Outsourcing and Offshoring Consulting": {
+   "id": 123,
+   "sector": "Professional Services",
+   "parent": "Business Consulting and Services",
+   "depth": 3
+  },
+  "Strategic Management Services": {
+   "id": 102,
+   "sector": "Professional Services",
+   "parent": "Business Consulting and Services",
+   "depth": 3
+  },
+  "Design Services": {
+   "id": 99,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Graphic Design": {
+   "id": 140,
+   "sector": "Professional Services",
+   "parent": "Design Services",
+   "depth": 3
+  },
+  "Regenerative Design": {
+   "id": 3256,
+   "sector": "Professional Services",
+   "parent": "Design Services",
+   "depth": 3
+  },
+  "Interior Design": {
+   "id": 3126,
+   "sector": "Professional Services",
+   "parent": "Design Services",
+   "depth": 3
+  },
+  "Engineering Services": {
+   "id": 3242,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Robotics Engineering": {
+   "id": 3248,
+   "sector": "Professional Services",
+   "parent": "Engineering Services",
+   "depth": 3
+  },
+  "Surveying and Mapping Services": {
+   "id": 3249,
+   "sector": "Professional Services",
+   "parent": "Engineering Services",
+   "depth": 3
+  },
+  "IT Services and IT Consulting": {
+   "id": 96,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Computer and Network Security": {
+   "id": 118,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "Digital Accessibility Services": {
+   "id": 3244,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Custom Software Development": {
+   "id": 3102,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Data Services": {
+   "id": 3106,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Design Services": {
+   "id": 1855,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Installation and Disposal": {
+   "id": 3104,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Operations and Maintenance": {
+   "id": 3103,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Testing and Evaluation": {
+   "id": 3107,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "IT System Training and Support": {
+   "id": 3105,
+   "sector": "Professional Services",
+   "parent": "IT Services and IT Consulting",
+   "depth": 3
+  },
+  "Legal Services": {
+   "id": 10,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Alternative Dispute Resolution": {
+   "id": 120,
+   "sector": "Professional Services",
+   "parent": "Legal Services",
+   "depth": 3
+  },
+  "Law Practice": {
+   "id": 9,
+   "sector": "Professional Services",
+   "parent": "Legal Services",
+   "depth": 3
+  },
+  "Photography": {
+   "id": 136,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Research Services": {
+   "id": 70,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Biotechnology Research": {
+   "id": 12,
+   "sector": "Professional Services",
+   "parent": "Research Services",
+   "depth": 3
+  },
+  "Nanotechnology Research": {
+   "id": 114,
+   "sector": "Professional Services",
+   "parent": "Research Services",
+   "depth": 3
+  },
+  "Think Tanks": {
+   "id": 130,
+   "sector": "Professional Services",
+   "parent": "Research Services",
+   "depth": 3
+  },
+  "Services for Renewable Energy": {
+   "id": 3243,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Veterinary Services": {
+   "id": 16,
+   "sector": "Professional Services",
+   "parent": "Professional Services",
+   "depth": 2
+  },
+  "Equipment Rental Services": {
+   "id": 1779,
+   "sector": "Real Estate and Equipment Rental Services",
+   "parent": "Real Estate and Equipment Rental Services",
+   "depth": 2
+  },
+  "Real Estate": {
+   "id": 44,
+   "sector": "Real Estate and Equipment Rental Services",
+   "parent": "Real Estate and Equipment Rental Services",
+   "depth": 2
+  },
+  "Leasing Non-residential Real Estate": {
+   "id": 128,
+   "sector": "Real Estate and Equipment Rental Services",
+   "parent": "Real Estate",
+   "depth": 3
+  },
+  "Leasing Residential Real Estate": {
+   "id": 1759,
+   "sector": "Real Estate and Equipment Rental Services",
+   "parent": "Real Estate",
+   "depth": 3
+  },
+  "Real Estate Agents and Brokers": {
+   "id": 1770,
+   "sector": "Real Estate and Equipment Rental Services",
+   "parent": "Real Estate",
+   "depth": 3
+  },
+  "Food and Beverage Retail": {
+   "id": 1339,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Online and Mail Order Retail": {
+   "id": 1445,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Apparel and Fashion": {
+   "id": 19,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Appliances, Electrical, and Electronic Equipment": {
+   "id": 1319,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Art Dealers": {
+   "id": 3186,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Art Supplies": {
+   "id": 111,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Books and Printed News": {
+   "id": 1409,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Building Materials and Garden Equipment": {
+   "id": 1324,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Florists": {
+   "id": 1423,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Furniture and Home Furnishings": {
+   "id": 1309,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Gasoline": {
+   "id": 1370,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Health and Personal Care Products": {
+   "id": 1359,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Luxury Goods and Jewelry": {
+   "id": 143,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Motor Vehicles": {
+   "id": 1292,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Musical Instruments": {
+   "id": 1407,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Office Equipment": {
+   "id": 138,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Office Supplies and Gifts": {
+   "id": 1424,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Retail Recyclable Materials & Used Merchandise": {
+   "id": 1431,
+   "sector": "Retail",
+   "parent": "Retail",
+   "depth": 2
+  },
+  "Media & Telecommunications": {
+   "id": 3133,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Media",
+   "depth": 2
+  },
+  "Book and Periodical Publishing": {
+   "id": 82,
+   "sector": "Technology, Information and Media",
+   "parent": "Media and Telecommunications",
+   "depth": 3
+  },
+  "Broadcast Media Production and Distribution": {
+   "id": 36,
+   "sector": "Technology, Information and Media",
+   "parent": "Media and Telecommunications",
+   "depth": 3
+  },
+  "Movies, Videos and Sound": {
+   "id": 35,
+   "sector": "Technology, Information and Media",
+   "parent": "Media and Telecommunications",
+   "depth": 3
+  },
+  "Telecommunications": {
+   "id": 8,
+   "sector": "Technology, Information and Media",
+   "parent": "Media and Telecommunications",
+   "depth": 3
+  },
+  "Technology, Information and Internet": {
+   "id": 6,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Media",
+   "depth": 2
+  },
+  "Data Infrastructure and Analytics": {
+   "id": 2458,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Internet",
+   "depth": 3
+  },
+  "Information Services": {
+   "id": 84,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Internet",
+   "depth": 3
+  },
+  "Internet Marketplace Platforms": {
+   "id": 1285,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Internet",
+   "depth": 3
+  },
+  "Social Networking Platforms": {
+   "id": 3127,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Internet",
+   "depth": 3
+  },
+  "Software Development": {
+   "id": 4,
+   "sector": "Technology, Information and Media",
+   "parent": "Technology, Information and Internet",
+   "depth": 3
+  },
+  "Airlines and Aviation": {
+   "id": 94,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Freight and Package Transportation": {
+   "id": 87,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Ground Passenger Transportation": {
+   "id": 1495,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Maritime Transportation": {
+   "id": 95,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Pipeline Transportation": {
+   "id": 1520,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Postal Services": {
+   "id": 1573,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Rail Transportation": {
+   "id": 1481,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Truck Transportation": {
+   "id": 92,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Warehousing and Storage": {
+   "id": 93,
+   "sector": "Transportation, Logistics, Supply Chain and Storage",
+   "parent": "Transportation, Logistics, Supply Chain and Storage",
+   "depth": 2
+  },
+  "Electric Power Generation": {
+   "id": 383,
+   "sector": "Utilities",
+   "parent": "Utilities",
+   "depth": 2
+  },
+  "Electric Power Transmission, Control, and Distribution": {
+   "id": 382,
+   "sector": "Utilities",
+   "parent": "Utilities",
+   "depth": 2
+  },
+  "Natural Gas Distribution": {
+   "id": 397,
+   "sector": "Utilities",
+   "parent": "Utilities",
+   "depth": 2
+  },
+  "Water, Waste, Steam, and Air Conditioning Services": {
+   "id": 398,
+   "sector": "Utilities",
+   "parent": "Utilities",
+   "depth": 2
+  },
+  "Wholesale Alcoholic Beverages": {
+   "id": 1267,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Apparel and Sewing Supplies": {
+   "id": 1222,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Appliances, Electrical, and Electronics": {
+   "id": 1171,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Building Materials": {
+   "id": 49,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Chemical and Allied Products": {
+   "id": 1257,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Computer Equipment": {
+   "id": 1157,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Drugs and Sundries": {
+   "id": 1221,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Food and Beverage": {
+   "id": 1231,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Footwear": {
+   "id": 1230,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Furniture and Home Furnishings": {
+   "id": 1137,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Hardware, Plumbing, Heating Equipment": {
+   "id": 1178,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Import and Export": {
+   "id": 134,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Luxury Goods and Jewelry": {
+   "id": 1208,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Machinery": {
+   "id": 1187,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Metals and Minerals": {
+   "id": 1166,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Motor Vehicles and Parts": {
+   "id": 1128,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Paper Products": {
+   "id": 1212,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Petroleum and Petroleum Products": {
+   "id": 1262,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Photography Equipment and Supplies": {
+   "id": 1153,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Raw Farm Products": {
+   "id": 1250,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Wholesale Recyclable Materials": {
+   "id": 1206,
+   "sector": "Wholesale",
+   "parent": "Wholesale",
+   "depth": 2
+  },
+  "Holding Companies": {
+   "id": 1905,
+   "sector": "Holding Companies",
+   "parent": "",
+   "depth": 1
+  }
+ }
+}

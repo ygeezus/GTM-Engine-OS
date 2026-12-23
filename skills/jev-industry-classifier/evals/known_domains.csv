@@ -1,0 +1,27 @@
+domain,gold_sector,gold_ecommerce,gold_status,note
+allbirds.com,Retail|Manufacturing,yes,live,DTC shoe brand on Shopify
+gymshark.com,Retail|Manufacturing,yes,live,DTC apparel on Shopify
+warbyparker.com,Retail|Manufacturing,yes,live,DTC eyewear
+casper.com,Retail|Manufacturing,yes,live,DTC mattresses
+grainger.com,Wholesale|Retail,yes,live,industrial distributor with cart
+shopify.com,"Technology, Information and Media",no,live,trap: commerce SaaS full of shop words
+hubspot.com,"Technology, Information and Media",no,live,SaaS
+stripe.com,"Technology, Information and Media|Financial Services",no,live,payments platform
+nytimes.com,"Technology, Information and Media",no,live,trap: sells subscriptions not goods
+zillow.com,"Technology, Information and Media|Real Estate and Equipment Rental Services",no,live,real estate marketplace
+mayoclinic.org,Hospitals and Health Care,no,live,hospital system
+kirkland.com,Professional Services,no,live,law firm
+deloitte.com,Professional Services,no,live,consulting and accounting
+ogilvy.com,Professional Services,no,live,advertising agency
+roberthalf.com,Administrative and Support Services,no,live,staffing
+caterpillar.com,Manufacturing,no,live,machinery maker; dealers sell
+johndeere.com,Manufacturing,no,live,machinery maker
+maersk.com,"Transportation, Logistics, Supply Chain and Storage",no,live,shipping
+marriott.com,Accommodation Services,no,live,trap: bookings not a store
+harvard.edu,Education,no,live,university
+turnerconstruction.com,Construction,no,live,general contractor
+exxonmobil.com,"Oil, Gas, and Mining",no,live,oil and gas
+duke-energy.com,Utilities,no,live,electric utility
+redcross.org,Consumer Services|Hospitals and Health Care,no,live,non-profit
+gsa.gov,Government Administration,no,live,US agency
+thisdomaindoesnotexist-qx7z41.com,,n/a,dead,DNS fails

@@ -1,0 +1,92 @@
+{
+ "name": "industry",
+ "version": "1.0.0",
+ "description": "Industry (LinkedIn Industry Codes V2), ecommerce yes/no, customer type, and site status for a raw list of company websites. Jev answers narrow questions. Code decides every verdict.",
+ "_thresholds_note": "Every value in thresholds is a PLACEHOLDER. Tune it per backend on the hand-labeled review sample with score_gold.py. Jev confidence and Workers AI self-reported confidence are on different scales. Do not reuse one backend's thresholds for the other.",
+ "thresholds": {
+  "industry_confidence": 0.5,
+  "sector_confidence": 0.5,
+  "hit": 0.7,
+  "no": 0.3,
+  "parked_hit": 0.7,
+  "customer_type_confidence": 0.5,
+  "min_text_chars": 250,
+  "min_serp_chars": 120,
+  "_status": "PLACEHOLDER"
+ },
+ "on_sector_mismatch": "industry",
+ "_on_sector_mismatch_note": "industry = a confident industry pick under another sector wins, and its sector comes from the taxonomy. sector = keep the sector pick only. Chosen on the 2026-10-19 known-domain run (Robert Half, Red Cross). Re-check with score_gold.py --sweep on the hand-labeled sample.",
+ "status_rules": {
+  "_note": "code_gate = no model call, the status is the verdict. use_page = classify on the homepage (or Browser Run text). serp_only = classify on Google results when a fallback found them, else no_evidence.",
+  "live": "use_page",
+  "redirected": "use_page",
+  "thin": "use_page",
+  "js_rendered": "use_page",
+  "blocked": "use_page",
+  "unreachable": "serp_only",
+  "dead": "serp_only",
+  "parked": "code_gate",
+  "placeholder": "code_gate"
+ },
+ "questions": {
+  "sector": {
+   "type": "choice",
+   "instructions": {
+    "question": "Which LinkedIn sector does this business belong to, based on {fields}?",
+    "focus": "Judge what the business itself does or sells. Ignore the industries it says it serves. A software company that serves hospitals is in Technology, Information and Media, not in Hospitals and Health Care."
+   }
+  },
+  "industry": {
+   "type": "choice",
+   "instructions": {
+    "question": "Which LinkedIn industry best describes what this business does or sells, based on {fields}?",
+    "focus": "Pick the most specific industry that fits the main business. Ignore the industries it serves. Pick other when no listed industry fits. Pick cannot_tell when the text does not say what the business does."
+   }
+  },
+  "customer_type": {
+   "type": "choice",
+   "instructions": "Based on {fields}, who pays this business?",
+   "criteria": {
+    "businesses": "Mostly other companies, organizations or professionals (B2B).",
+    "consumers": "Mostly individual people buying for themselves (B2C).",
+    "both": "The text shows clear offers for both businesses and consumers.",
+    "cannot_tell": "The text does not show who the customers are."
+   }
+  },
+  "sells_online": {
+   "type": "noul",
+   "instructions": "Based on {fields}, can a buyer choose a product and pay for it on this website, through product pages and a cart or checkout?",
+   "criteria": {
+    "true": "The site is an online store. It sells physical or digital goods with product pages, prices and a cart, basket or checkout.",
+    "false": "The site sells services, software subscriptions, quotes or bookings, or it only shows products that are bought elsewhere (dealers, retailers, request a quote)."
+   }
+  },
+  "parked_or_placeholder": {
+   "type": "noul",
+   "needs": "site_text",
+   "instructions": "Is `site.text` a parked domain, a domain-for-sale page, a coming-soon page, a default hosting page, or a page with no real business content?",
+   "criteria": {
+    "true": "The page sells the domain, shows ads for unrelated searches, says the site is coming soon, or is a hosting or server default page.",
+    "false": "The page belongs to a working business and says what it does."
+   }
+  }
+ },
+ "escape_options": {
+  "other": "No listed option fits the main business.",
+  "cannot_tell": "The text does not say what the business does."
+ },
+ "backend_thresholds": {
+  "_note": "Overrides of `thresholds` per backend. Clef confidence is (p_max - 1/n)/(1 - 1/n), so on the 232-option industry Choice a correct top pick often scores 0.05-0.2. Values from score_gold.py --sweep on evals/known_domains.csv, 2026-10-20 (26/26 sectors, in-sample: re-check on the 1K pilot labels). Jev and Bedrock still use the PLACEHOLDER base values.",
+  "clef": {
+   "industry_confidence": 0.05,
+   "sector_confidence": 0.1,
+   "customer_type_confidence": 0.2
+  },
+  "parallel": {
+   "_status": "PLACEHOLDER, copied from clef (same (p_max - 1/n)/(1 - 1/n) confidence on Parallel choice probabilities). Tune with score_gold.py --sweep before a live run decides sends. 2026-11-19",
+   "industry_confidence": 0.05,
+   "sector_confidence": 0.1,
+   "customer_type_confidence": 0.2
+  }
+ }
+}
