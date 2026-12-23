@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "spider": {
+      "command": "npx",
+      "args": ["-y", "@spider-cloud/spider-mcp"],
+      "env": {
+        "SPIDER_API_KEY": "${SPIDER_API_KEY}"
+      }
+    },
+    "aiark": {
+      "command": "node",
+      "args": ["./scripts/aiark-mcp.js"],
+      "env": {
+        "AIARK_API_KEY": "${AIARK_API_KEY}"
+      }
+    },
+    "discolike": {
+      "command": "node",
+      "args": ["./scripts/discolike-mcp.js"],
+      "env": {
+        "DISCOLIKE_API_KEY": "${DISCOLIKE_API_KEY}"
+      }
+    }
+  }
+}

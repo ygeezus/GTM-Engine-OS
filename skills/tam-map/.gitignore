@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Claude Code local
+.claude/
+.mcp.local.json
+
+# Output
+output/
+*.csv
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+package-lock.json
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs
+*.log
