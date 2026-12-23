@@ -1,0 +1,18 @@
+{
+  "accounts": [
+    {"name": "Northwind", "domain": "northwind.example", "fit": "A"},
+    {"name": "Fabrikam", "domain": "www.fabrikam.example", "fit": "B", "owner": "ana"},
+    {"name": "Contoso", "domain": "contoso.example", "fit": "D"},
+    {"name": "Litware", "domain": "litware.example", "fit": "B"}
+  ],
+  "events": [
+    {"domain": "https://www.northwind.example/jobs", "type": "hiring_role", "date": "2026-01-10", "source": "careers page"},
+    {"domain": "northwind.example", "type": "hiring_role", "date": "2026-01-10", "source": "job board"},
+    {"domain": "northwind.example", "type": "new_leader", "date": "2026-01-02", "source": "press page"},
+    {"domain": "fabrikam.example", "type": "usage_spike", "date": "2026-01-14", "source": "product"},
+    {"domain": "contoso.example", "type": "funding", "date": "2026-01-12", "source": "press page"},
+    {"domain": "litware.example", "type": "pricing_page_visit", "date": "2026-01-13", "source": "analytics"},
+    {"domain": "unknown.example", "type": "funding", "date": "2026-01-12", "source": "press page"},
+    {"domain": "litware.example", "type": "funding", "date": "2026-01-12"}
+  ]
+}
