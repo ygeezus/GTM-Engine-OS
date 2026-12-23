@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" role="img" aria-labelledby="t d"><title id="t">The GTM loop</title><desc id="d">Ten stages in a loop: Win/loss, ICP and ontology, Lists, Qualify and enrich, Signals, Offers and creative, Campaigns, Routing and CRM, Sales, Learn, then back to win/loss.</desc>
+<style>text{font-family:"Avenir Next","Segoe UI",Inter,Helvetica,Arial,sans-serif;text-anchor:middle}.n{font-weight:700;font-size:27px;fill:#F4F3FF}.q{font-weight:500;font-size:21px;fill:#CFD1FF}@media (prefers-reduced-motion:reduce){.m{display:none}}</style>
+<rect width="1600" height="620" fill="#1B1FA8"/>
+<path id="p" d="M190 190H1410C1575 190 1575 430 1410 430H190C25 430 25 190 190 190Z" fill="none" stroke="#6469E8" stroke-width="5"/>
+<circle class="m" r="11" fill="#FFB52E"><animateMotion dur="18s" begin="-0s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+<circle class="m" r="11" fill="#FFB52E"><animateMotion dur="18s" begin="-6s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+<circle class="m" r="11" fill="#FFB52E"><animateMotion dur="18s" begin="-12s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+<circle cx="190" cy="190" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="190" y="128">Win/loss</text><text class="q" x="190" y="158">why you win</text>
+<circle cx="495" cy="190" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="495" y="128">ICP and ontology</text><text class="q" x="495" y="158">who fits</text>
+<circle cx="800" cy="190" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="800" y="128">Lists</text><text class="q" x="800" y="158">where they are</text>
+<circle cx="1105" cy="190" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="1105" y="128">Qualify and enrich</text><text class="q" x="1105" y="158">can you reach them</text>
+<circle cx="1410" cy="190" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="1410" y="128">Signals</text><text class="q" x="1410" y="158">why now</text>
+<circle cx="1410" cy="430" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="1410" y="482">Offers and creative</text><text class="q" x="1410" y="512">why reply</text>
+<circle cx="1105" cy="430" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="1105" y="482">Campaigns</text><text class="q" x="1105" y="512">the right message</text>
+<circle cx="800" cy="430" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="800" y="482">Routing and CRM</text><text class="q" x="800" y="512">the right owner</text>
+<circle cx="495" cy="430" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="495" y="482">Sales</text><text class="q" x="495" y="512">the real conversation</text>
+<circle cx="190" cy="430" r="13" fill="#1B1FA8" stroke="#F4F3FF" stroke-width="5"/><text class="n" x="190" y="482">Learn</text><text class="q" x="190" y="512">what changes next</text>
+<text class="q" x="800" y="318">What you learn at the end changes where you start.</text></svg>
